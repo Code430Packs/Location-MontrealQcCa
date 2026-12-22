@@ -8,6 +8,10 @@ One file per district: the importer's inputs for `packs/<district>/`. See the ga
 - **Give each district a border** on the chunk grid of that origin, `"border": {"chunks": [x0,
   z0, x1, z1]}` (256 m chunks, x east, z south), instead of a bbox. Districts must not overlap;
   the importer refuses one that does.
+- **This city's grid is turned** `"grid_rotation_deg": -45` (45° anticlockwise about the
+  origin) so a chunk row follows the Rivière des Mille Îles: x runs north-east along the river
+  and z runs south-east, toward it. Every district here uses the same rotation; the importer
+  refuses a mix. Plan new districts with the game's `tools/region_picker/districts.html`.
 
 ```json
 {

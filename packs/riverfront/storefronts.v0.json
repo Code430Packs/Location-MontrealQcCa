@@ -1,0 +1,1739 @@
+{
+ "bays": [
+  {
+   "a": [
+    965.29,
+    774.97
+   ],
+   "b": [
+    972.91,
+    774.41
+   ],
+   "building": "w1090461367.0",
+   "category": "convenience",
+   "id": "w1090461367.0/6/1",
+   "kind": "mapped",
+   "seed": 2281053081
+  },
+  {
+   "a": [
+    53.81,
+    -104.27
+   ],
+   "b": [
+    60.54,
+    -104.56
+   ],
+   "building": "w1090977521.0",
+   "category": "shop",
+   "id": "w1090977521.0/4/1",
+   "kind": "vacant",
+   "seed": 2178232157,
+   "street": "Rue Pelchat"
+  },
+  {
+   "a": [
+    1068.79,
+    1013.72
+   ],
+   "b": [
+    1068.85,
+    1020.67
+   ],
+   "building": "w1204900410.0",
+   "category": "fast_food",
+   "chain": "Q1466184",
+   "id": "w1204900410.0/2/2",
+   "kind": "mapped",
+   "seed": 30991559,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1067.54,
+    914.38
+   ],
+   "b": [
+    1069.49,
+    921.01
+   ],
+   "building": "w1204900415.0",
+   "category": "restaurant",
+   "chain": "Q106963815",
+   "id": "w1204900415.0/2/1",
+   "kind": "mapped",
+   "seed": 178467656,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1883.15,
+    632.65
+   ],
+   "b": [
+    1883.27,
+    639.74
+   ],
+   "building": "w1206726740.0",
+   "category": "health",
+   "id": "w1206726740.0/1/1",
+   "kind": "mapped",
+   "seed": 1067049465,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    1070.06,
+    1229.33
+   ],
+   "b": [
+    1069.97,
+    1240.39
+   ],
+   "building": "w1207279400.0",
+   "category": "restaurant",
+   "id": "w1207279400.0/0/0",
+   "kind": "mapped",
+   "seed": 770971319,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    149.9,
+    679.96
+   ],
+   "b": [
+    141.56,
+    680.38
+   ],
+   "building": "w1207281217.0",
+   "category": "restaurant",
+   "id": "w1207281217.0/2/0",
+   "kind": "mapped",
+   "seed": 3545766532,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -84.54,
+    648.1
+   ],
+   "b": [
+    -95.55,
+    648.25
+   ],
+   "building": "w1207283648.0",
+   "category": "home",
+   "id": "w1207283648.0/1/0",
+   "kind": "mapped",
+   "seed": 727653236,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1080.89,
+    559.69
+   ],
+   "b": [
+    -1089.17,
+    559.53
+   ],
+   "building": "w1207286190.0",
+   "category": "health",
+   "id": "w1207286190.0/0/0",
+   "kind": "mapped",
+   "seed": 3133709256,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1588.3,
+    391.56
+   ],
+   "b": [
+    -1597.12,
+    391.91
+   ],
+   "building": "w1207286801.0",
+   "category": "convenience",
+   "id": "w1207286801.0/5/0",
+   "kind": "mapped",
+   "seed": 3162659686,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    962.67,
+    268.37
+   ],
+   "b": [
+    962.5,
+    259.76
+   ],
+   "building": "w1222590877.0",
+   "category": "auto",
+   "chain": "Q22318193",
+   "id": "w1222590877.0/0/0",
+   "kind": "mapped",
+   "seed": 3363784953,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1017.49,
+    220.36
+   ],
+   "b": [
+    1017.91,
+    227.17
+   ],
+   "building": "w1222595439.0",
+   "category": "clothes",
+   "id": "w1222595439.0/2/1",
+   "kind": "mapped",
+   "seed": 343332704,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1025.63,
+    285.66
+   ],
+   "b": [
+    1026.01,
+    293.77
+   ],
+   "building": "w1222595445.0",
+   "category": "restaurant",
+   "id": "w1222595445.0/1/1",
+   "kind": "mapped",
+   "seed": 2337561208,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1027.49,
+    314.41
+   ],
+   "b": [
+    1028.41,
+    319.93
+   ],
+   "building": "w1222595446.0",
+   "category": "health",
+   "id": "w1222595446.0/0/0",
+   "kind": "filler",
+   "seed": 178851854,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1024.47,
+    302.19
+   ],
+   "b": [
+    1024.56,
+    308.31
+   ],
+   "building": "w1222595446.0",
+   "category": "restaurant",
+   "id": "w1222595446.0/4/0",
+   "kind": "filler",
+   "seed": 3802485345,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1024.56,
+    308.31
+   ],
+   "b": [
+    1024.65,
+    314.44
+   ],
+   "building": "w1222595446.0",
+   "category": "restaurant",
+   "id": "w1222595446.0/4/1",
+   "kind": "filler",
+   "seed": 1371933386,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1026.76,
+    331.51
+   ],
+   "b": [
+    1026.9,
+    341.55
+   ],
+   "building": "w1222595449.0",
+   "category": "health",
+   "id": "w1222595449.0/3/0",
+   "kind": "mapped",
+   "seed": 4262251816,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1030.05,
+    388.12
+   ],
+   "b": [
+    1030.19,
+    399.72
+   ],
+   "building": "w1222595450.0",
+   "category": "health",
+   "id": "w1222595450.0/2/0",
+   "kind": "mapped",
+   "seed": 1198509985,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1032.99,
+    456.79
+   ],
+   "b": [
+    1033.73,
+    467.57
+   ],
+   "building": "w1222595456.0",
+   "category": "hair_beauty",
+   "id": "w1222595456.0/1/0",
+   "kind": "mapped",
+   "seed": 3953756187,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1035.2,
+    478.29
+   ],
+   "b": [
+    1035.29,
+    484.8
+   ],
+   "building": "w1222595458.0",
+   "category": "clothes",
+   "id": "w1222595458.0/2/0",
+   "kind": "filler",
+   "seed": 3892932476,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1035.29,
+    484.8
+   ],
+   "b": [
+    1035.38,
+    491.31
+   ],
+   "building": "w1222595458.0",
+   "category": "clothes",
+   "id": "w1222595458.0/2/1",
+   "kind": "mapped",
+   "seed": 2954018648,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    70.34,
+    -185.84
+   ],
+   "b": [
+    81.41,
+    -186.28
+   ],
+   "building": "w154558299.0",
+   "category": "auto",
+   "id": "w154558299.0/6/0",
+   "kind": "mapped",
+   "seed": 3039221225,
+   "street": "Montée Sanche"
+  },
+  {
+   "a": [
+    1070.46,
+    952.33
+   ],
+   "b": [
+    1072.92,
+    961.13
+   ],
+   "building": "w154563547.0",
+   "category": "fast_food",
+   "chain": "Q38076",
+   "id": "w154563547.0/2/1",
+   "kind": "mapped",
+   "seed": 3105296875,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1081.98,
+    1122.67
+   ],
+   "b": [
+    1091.36,
+    1122.26
+   ],
+   "building": "w243941400.0",
+   "category": "cafe",
+   "chain": "Q64924449",
+   "id": "w243941400.0/0/0",
+   "kind": "mapped",
+   "seed": 1714919620,
+   "street": "Rue Cloutier"
+  },
+  {
+   "a": [
+    1072.92,
+    1062.13
+   ],
+   "b": [
+    1073.24,
+    1068.53
+   ],
+   "building": "w243941401.0",
+   "category": "bakery",
+   "id": "w243941401.0/3/1",
+   "kind": "mapped",
+   "seed": 2325918737,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    925.32,
+    118.6
+   ],
+   "b": [
+    933.68,
+    118.02
+   ],
+   "building": "w378665391.0",
+   "category": "bank",
+   "id": "w378665391.0/1/0",
+   "kind": "filler",
+   "seed": 3952880462,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    933.68,
+    118.02
+   ],
+   "b": [
+    942.05,
+    117.44
+   ],
+   "building": "w378665391.0",
+   "category": "bank",
+   "id": "w378665391.0/1/1",
+   "kind": "filler",
+   "seed": 1935973646,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    942.05,
+    117.44
+   ],
+   "b": [
+    950.42,
+    116.86
+   ],
+   "building": "w378665391.0",
+   "category": "bank",
+   "chain": "Q666694",
+   "id": "w378665391.0/1/2",
+   "kind": "mapped",
+   "seed": 3219187261,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    950.42,
+    116.86
+   ],
+   "b": [
+    958.78,
+    116.28
+   ],
+   "building": "w378665391.0",
+   "category": "bank",
+   "id": "w378665391.0/1/3",
+   "kind": "filler",
+   "seed": 1034482363,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    978.65,
+    627.78
+   ],
+   "b": [
+    977.9,
+    619.5
+   ],
+   "building": "w40433508.0",
+   "category": "shop",
+   "chain": "Q71096495",
+   "id": "w40433508.0/3/0",
+   "kind": "mapped",
+   "seed": 416033891,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    977.9,
+    619.5
+   ],
+   "b": [
+    977.15,
+    611.22
+   ],
+   "building": "w40433508.0",
+   "category": "restaurant",
+   "id": "w40433508.0/3/1",
+   "kind": "mapped",
+   "seed": 1467129450,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    977.15,
+    611.22
+   ],
+   "b": [
+    976.4,
+    602.94
+   ],
+   "building": "w40433508.0",
+   "category": "pharmacy",
+   "chain": "Q3117457",
+   "id": "w40433508.0/3/2",
+   "kind": "mapped",
+   "seed": 1880908582,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    975.65,
+    594.66
+   ],
+   "b": [
+    974.9,
+    586.38
+   ],
+   "building": "w40433508.0",
+   "category": "services",
+   "chain": "Q1032001",
+   "id": "w40433508.0/3/4",
+   "kind": "mapped",
+   "seed": 3994455708,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    -376.0,
+    595.67
+   ],
+   "b": [
+    -376.27,
+    588.72
+   ],
+   "building": "w435219586.0",
+   "category": "cafe",
+   "chain": "Q175106",
+   "id": "w435219586.0/2/1",
+   "kind": "mapped",
+   "seed": 3656885003,
+   "street": "6e Avenue"
+  },
+  {
+   "a": [
+    -329.61,
+    636.59
+   ],
+   "b": [
+    -329.37,
+    643.7
+   ],
+   "building": "w437193702.0",
+   "category": "liquor",
+   "id": "w437193702.0/1/0",
+   "kind": "mapped",
+   "seed": 2020283444,
+   "street": "Carré Dubois"
+  },
+  {
+   "a": [
+    -481.11,
+    563.74
+   ],
+   "b": [
+    -481.94,
+    569.88
+   ],
+   "building": "w437193707.0",
+   "category": "convenience",
+   "chain": "Q2836957",
+   "id": "w437193707.0/0/1",
+   "kind": "mapped",
+   "seed": 643908723,
+   "street": "Voie d'accès Curé-Boivin"
+  },
+  {
+   "a": [
+    -507.64,
+    653.76
+   ],
+   "b": [
+    -506.88,
+    649.74
+   ],
+   "building": "w437193709.0",
+   "category": "clothes",
+   "id": "w437193709.0/3/0",
+   "kind": "mapped",
+   "seed": 2163565539,
+   "street": "9e Avenue"
+  },
+  {
+   "a": [
+    -509.92,
+    665.78
+   ],
+   "b": [
+    -508.4,
+    657.76
+   ],
+   "building": "w437193709.0",
+   "category": "health",
+   "id": "w437193709.0/9/0",
+   "kind": "mapped",
+   "seed": 68401756,
+   "street": "9e Avenue"
+  },
+  {
+   "a": [
+    -468.52,
+    643.41
+   ],
+   "b": [
+    -476.37,
+    641.6
+   ],
+   "building": "w437193712.0",
+   "category": "health",
+   "id": "w437193712.0/2/2",
+   "kind": "mapped",
+   "seed": 2702093118,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -328.07,
+    588.86
+   ],
+   "b": [
+    -327.69,
+    595.32
+   ],
+   "building": "w437382405.0",
+   "category": "fast_food",
+   "chain": "Q3206579",
+   "id": "w437382405.0/1/1",
+   "kind": "mapped",
+   "seed": 2991496472,
+   "street": "6e Avenue"
+  },
+  {
+   "a": [
+    -269.27,
+    636.02
+   ],
+   "b": [
+    -278.08,
+    636.72
+   ],
+   "building": "w437382444.0",
+   "category": "hair_beauty",
+   "id": "w437382444.0/3/1",
+   "kind": "mapped",
+   "seed": 56308886,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -278.08,
+    636.72
+   ],
+   "b": [
+    -286.89,
+    637.42
+   ],
+   "building": "w437382444.0",
+   "category": "hair_beauty",
+   "id": "w437382444.0/3/2",
+   "kind": "mapped",
+   "seed": 3734325647,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -200.85,
+    635.7
+   ],
+   "b": [
+    -209.68,
+    635.68
+   ],
+   "building": "w437382451.0",
+   "category": "bakery",
+   "id": "w437382451.0/4/1",
+   "kind": "mapped",
+   "seed": 2100194008,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1919.69,
+    526.93
+   ],
+   "b": [
+    -1922.33,
+    519.7
+   ],
+   "building": "w437586403.0",
+   "category": "hair_beauty",
+   "id": "w437586403.0/2/0",
+   "kind": "mapped",
+   "seed": 653551107,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1922.33,
+    519.7
+   ],
+   "b": [
+    -1924.96,
+    512.46
+   ],
+   "building": "w437586403.0",
+   "category": "health",
+   "id": "w437586403.0/2/1",
+   "kind": "mapped",
+   "seed": 2013194228,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1924.96,
+    512.46
+   ],
+   "b": [
+    -1927.6,
+    505.22
+   ],
+   "building": "w437586403.0",
+   "category": "pharmacy",
+   "chain": "Q683265",
+   "id": "w437586403.0/2/2",
+   "kind": "mapped",
+   "seed": 316807102,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1900.74,
+    482.14
+   ],
+   "b": [
+    -1902.42,
+    475.03
+   ],
+   "building": "w437586404.0",
+   "category": "restaurant",
+   "id": "w437586404.0/2/1",
+   "kind": "mapped",
+   "seed": 2629705919,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1902.42,
+    475.03
+   ],
+   "b": [
+    -1904.09,
+    467.93
+   ],
+   "building": "w437586404.0",
+   "category": "shop",
+   "id": "w437586404.0/2/2",
+   "kind": "mapped",
+   "seed": 2356769490,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1977.96,
+    440.43
+   ],
+   "b": [
+    -1981.33,
+    429.95
+   ],
+   "building": "w437586407.0",
+   "category": "fast_food",
+   "chain": "Q3206579",
+   "id": "w437586407.0/0/0",
+   "kind": "mapped",
+   "seed": 1299307069,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -66.9,
+    610.29
+   ],
+   "b": [
+    -66.78,
+    618.34
+   ],
+   "building": "w438345857.0",
+   "category": "health",
+   "id": "w438345857.0/1/1",
+   "kind": "mapped",
+   "seed": 3010494356,
+   "street": "3e Avenue"
+  },
+  {
+   "a": [
+    74.62,
+    638.8
+   ],
+   "b": [
+    81.07,
+    638.72
+   ],
+   "building": "w438345858.0",
+   "category": "restaurant",
+   "id": "w438345858.0/2/0",
+   "kind": "filler",
+   "seed": 1062974947,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    81.07,
+    638.72
+   ],
+   "b": [
+    87.53,
+    638.63
+   ],
+   "building": "w438345858.0",
+   "category": "restaurant",
+   "id": "w438345858.0/2/1",
+   "kind": "mapped",
+   "seed": 265765039,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -47.53,
+    619.08
+   ],
+   "b": [
+    -40.02,
+    620.35
+   ],
+   "building": "w438345860.0",
+   "category": "services",
+   "id": "w438345860.0/2/0",
+   "kind": "mapped",
+   "seed": 3850932436,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -40.02,
+    620.35
+   ],
+   "b": [
+    -32.52,
+    621.61
+   ],
+   "building": "w438345860.0",
+   "category": "restaurant",
+   "id": "w438345860.0/2/1",
+   "kind": "mapped",
+   "seed": 3806485291,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -32.52,
+    621.61
+   ],
+   "b": [
+    -25.02,
+    622.88
+   ],
+   "building": "w438345860.0",
+   "category": "hair_beauty",
+   "id": "w438345860.0/2/2",
+   "kind": "mapped",
+   "seed": 1972074583,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -25.02,
+    622.88
+   ],
+   "b": [
+    -17.52,
+    624.14
+   ],
+   "building": "w438345860.0",
+   "category": "restaurant",
+   "id": "w438345860.0/2/3",
+   "kind": "mapped",
+   "seed": 1181570961,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -17.52,
+    624.14
+   ],
+   "b": [
+    -10.02,
+    625.41
+   ],
+   "building": "w438345860.0",
+   "category": "restaurant",
+   "id": "w438345860.0/2/4",
+   "kind": "mapped",
+   "seed": 2069899085,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -10.02,
+    625.41
+   ],
+   "b": [
+    -2.51,
+    626.67
+   ],
+   "building": "w438345860.0",
+   "category": "restaurant",
+   "id": "w438345860.0/2/5",
+   "kind": "filler",
+   "seed": 1103897256,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -2.51,
+    626.67
+   ],
+   "b": [
+    4.99,
+    627.94
+   ],
+   "building": "w438345860.0",
+   "category": "fast_food",
+   "id": "w438345860.0/2/6",
+   "kind": "mapped",
+   "seed": 3252146971,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    4.99,
+    627.94
+   ],
+   "b": [
+    12.49,
+    629.21
+   ],
+   "building": "w438345860.0",
+   "category": "services",
+   "id": "w438345860.0/2/7",
+   "kind": "mapped",
+   "seed": 474992327,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    151.81,
+    607.15
+   ],
+   "b": [
+    150.1,
+    613.7
+   ],
+   "building": "w438345862.0",
+   "category": "convenience",
+   "id": "w438345862.0/0/0",
+   "kind": "mapped",
+   "seed": 577816117,
+   "street": "Montée Sanche"
+  },
+  {
+   "a": [
+    26.24,
+    627.48
+   ],
+   "b": [
+    34.13,
+    628.72
+   ],
+   "building": "w438345864.0",
+   "category": "clothes",
+   "id": "w438345864.0/4/0",
+   "kind": "mapped",
+   "seed": 1742600143,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    34.13,
+    628.72
+   ],
+   "b": [
+    42.03,
+    629.95
+   ],
+   "building": "w438345864.0",
+   "category": "hair_beauty",
+   "id": "w438345864.0/4/1",
+   "kind": "mapped",
+   "seed": 4246047502,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    42.03,
+    629.95
+   ],
+   "b": [
+    49.93,
+    631.19
+   ],
+   "building": "w438345864.0",
+   "category": "electronics",
+   "id": "w438345864.0/4/2",
+   "kind": "mapped",
+   "seed": 2206848062,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    49.93,
+    631.19
+   ],
+   "b": [
+    57.82,
+    632.42
+   ],
+   "building": "w438345864.0",
+   "category": "cafe",
+   "id": "w438345864.0/4/3",
+   "kind": "mapped",
+   "seed": 2302330287,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -100.98,
+    602.27
+   ],
+   "b": [
+    -98.99,
+    591.36
+   ],
+   "building": "w438345865.0",
+   "category": "auto",
+   "id": "w438345865.0/7/0",
+   "kind": "mapped",
+   "seed": 1123089509,
+   "street": "3e Avenue"
+  },
+  {
+   "a": [
+    909.97,
+    21.36
+   ],
+   "b": [
+    910.13,
+    13.84
+   ],
+   "building": "w46818517.0",
+   "category": "liquor",
+   "chain": "Q3488077",
+   "id": "w46818517.0/3/0",
+   "kind": "mapped",
+   "seed": 2983906334,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    910.13,
+    13.84
+   ],
+   "b": [
+    910.3,
+    6.31
+   ],
+   "building": "w46818517.0",
+   "category": "shop",
+   "id": "w46818517.0/3/1",
+   "kind": "mapped",
+   "seed": 3161613126,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    910.3,
+    6.31
+   ],
+   "b": [
+    910.47,
+    -1.22
+   ],
+   "building": "w46818517.0",
+   "category": "books_gifts",
+   "id": "w46818517.0/3/2",
+   "kind": "mapped",
+   "seed": 217282063,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    954.67,
+    154.4
+   ],
+   "b": [
+    946.17,
+    154.68
+   ],
+   "building": "w46818519.0",
+   "category": "hair_beauty",
+   "id": "w46818519.0/0/0",
+   "kind": "mapped",
+   "seed": 2498056023,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    946.17,
+    154.68
+   ],
+   "b": [
+    937.66,
+    154.96
+   ],
+   "building": "w46818519.0",
+   "category": "restaurant",
+   "id": "w46818519.0/0/1",
+   "kind": "mapped",
+   "seed": 927627883,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    937.66,
+    154.96
+   ],
+   "b": [
+    929.16,
+    155.24
+   ],
+   "building": "w46818519.0",
+   "category": "hair_beauty",
+   "id": "w46818519.0/0/2",
+   "kind": "mapped",
+   "seed": 158146563,
+   "street": "Rue du Parc"
+  },
+  {
+   "a": [
+    -1988.28,
+    544.6
+   ],
+   "b": [
+    -1990.39,
+    537.96
+   ],
+   "building": "w46818851.0",
+   "category": "shop",
+   "chain": "Q4889038",
+   "id": "w46818851.0/3/0",
+   "kind": "mapped",
+   "seed": 942637355,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1990.39,
+    537.96
+   ],
+   "b": [
+    -1992.51,
+    531.33
+   ],
+   "building": "w46818851.0",
+   "category": "services",
+   "id": "w46818851.0/3/1",
+   "kind": "mapped",
+   "seed": 2154156979,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    -1992.51,
+    531.33
+   ],
+   "b": [
+    -1994.63,
+    524.69
+   ],
+   "building": "w46818851.0",
+   "category": "clothes",
+   "id": "w46818851.0/3/2",
+   "kind": "mapped",
+   "seed": 3548256550,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    975.68,
+    435.74
+   ],
+   "b": [
+    975.45,
+    427.84
+   ],
+   "building": "w46818880.0",
+   "category": "health",
+   "id": "w46818880.0/5/0",
+   "kind": "mapped",
+   "seed": 3439915225,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    975.45,
+    427.84
+   ],
+   "b": [
+    975.22,
+    419.94
+   ],
+   "building": "w46818880.0",
+   "category": "health",
+   "id": "w46818880.0/5/1",
+   "kind": "filler",
+   "seed": 3597834560,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    975.22,
+    419.94
+   ],
+   "b": [
+    974.99,
+    412.04
+   ],
+   "building": "w46818880.0",
+   "category": "health",
+   "id": "w46818880.0/5/2",
+   "kind": "filler",
+   "seed": 4089071648,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    974.99,
+    412.04
+   ],
+   "b": [
+    974.76,
+    404.15
+   ],
+   "building": "w46818880.0",
+   "category": "restaurant",
+   "id": "w46818880.0/5/3",
+   "kind": "filler",
+   "seed": 1864725679,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    974.76,
+    404.15
+   ],
+   "b": [
+    974.53,
+    396.25
+   ],
+   "building": "w46818880.0",
+   "category": "restaurant",
+   "id": "w46818880.0/5/4",
+   "kind": "filler",
+   "seed": 1115145278,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    974.53,
+    396.25
+   ],
+   "b": [
+    974.3,
+    388.35
+   ],
+   "building": "w46818880.0",
+   "category": "restaurant",
+   "id": "w46818880.0/5/5",
+   "kind": "mapped",
+   "seed": 3309853606,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    991.51,
+    1284.51
+   ],
+   "b": [
+    984.1,
+    1284.63
+   ],
+   "building": "w46818973.0",
+   "category": "health",
+   "id": "w46818973.0/4/0",
+   "kind": "mapped",
+   "seed": 2900703864,
+   "street": "Rue Thorncliffe Ouest"
+  },
+  {
+   "a": [
+    1078.01,
+    1171.29
+   ],
+   "b": [
+    1071.14,
+    1171.48
+   ],
+   "building": "w521000974.0",
+   "category": "cafe",
+   "chain": "Q37158",
+   "id": "w521000974.0/1/1",
+   "kind": "mapped",
+   "seed": 2451694136,
+   "street": "Rue Cloutier"
+  },
+  {
+   "a": [
+    1108.39,
+    838.48
+   ],
+   "b": [
+    1101.85,
+    838.57
+   ],
+   "building": "w523341781.0",
+   "category": "cafe",
+   "chain": "Q175106",
+   "id": "w523341781.0/5/0",
+   "kind": "mapped",
+   "seed": 691140038,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    1101.85,
+    838.57
+   ],
+   "b": [
+    1095.3,
+    838.66
+   ],
+   "building": "w523341781.0",
+   "category": "convenience",
+   "id": "w523341781.0/5/1",
+   "kind": "mapped",
+   "seed": 2627563080,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    977.81,
+    708.42
+   ],
+   "b": [
+    977.09,
+    700.06
+   ],
+   "building": "w653796367.0",
+   "category": "bank",
+   "chain": "Q806693",
+   "id": "w653796367.0/0/0",
+   "kind": "mapped",
+   "seed": 2851225283,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    967.92,
+    980.71
+   ],
+   "b": [
+    976.7,
+    980.47
+   ],
+   "building": "w653816026.0",
+   "category": "grocery",
+   "id": "w653816026.0/3/0",
+   "kind": "mapped",
+   "seed": 1546903619,
+   "street": "Chemin du Manoir"
+  },
+  {
+   "a": [
+    976.7,
+    980.47
+   ],
+   "b": [
+    985.49,
+    980.24
+   ],
+   "building": "w653816026.0",
+   "category": "restaurant",
+   "id": "w653816026.0/3/1",
+   "kind": "mapped",
+   "seed": 3389085457,
+   "street": "Chemin du Manoir"
+  },
+  {
+   "a": [
+    964.45,
+    1543.22
+   ],
+   "b": [
+    962.3,
+    1550.58
+   ],
+   "building": "w790041198.0",
+   "category": "hair_beauty",
+   "id": "w790041198.0/2/0",
+   "kind": "mapped",
+   "seed": 2375634356,
+   "street": "Rue de l'Île-Bélair Ouest"
+  },
+  {
+   "a": [
+    1096.21,
+    1300.51
+   ],
+   "b": [
+    1090.27,
+    1300.47
+   ],
+   "building": "w790041205.0",
+   "category": "hair_beauty",
+   "id": "w790041205.0/4/0",
+   "kind": "mapped",
+   "seed": 13902605,
+   "street": "Rue Thorncliffe Est"
+  },
+  {
+   "a": [
+    1090.27,
+    1300.47
+   ],
+   "b": [
+    1084.34,
+    1300.44
+   ],
+   "building": "w790041205.0",
+   "category": "hair_beauty",
+   "id": "w790041205.0/4/1",
+   "kind": "mapped",
+   "seed": 2894676064,
+   "street": "Rue Thorncliffe Est"
+  },
+  {
+   "a": [
+    1084.34,
+    1300.44
+   ],
+   "b": [
+    1078.41,
+    1300.4
+   ],
+   "building": "w790041205.0",
+   "category": "restaurant",
+   "id": "w790041205.0/4/2",
+   "kind": "mapped",
+   "seed": 1836673581,
+   "street": "Rue Thorncliffe Est"
+  },
+  {
+   "a": [
+    991.28,
+    1254.86
+   ],
+   "b": [
+    997.99,
+    1254.89
+   ],
+   "building": "w790041206.0",
+   "category": "grocery",
+   "id": "w790041206.0/3/0",
+   "kind": "mapped",
+   "seed": 2664525862,
+   "street": "Rue Thorncliffe Ouest"
+  },
+  {
+   "a": [
+    997.99,
+    1254.89
+   ],
+   "b": [
+    1004.7,
+    1254.93
+   ],
+   "building": "w790041206.0",
+   "category": "cafe",
+   "id": "w790041206.0/3/1",
+   "kind": "mapped",
+   "seed": 135096922,
+   "street": "Rue Thorncliffe Ouest"
+  },
+  {
+   "a": [
+    1114.33,
+    755.54
+   ],
+   "b": [
+    1112.37,
+    748.51
+   ],
+   "building": "w790041209.0",
+   "category": "fast_food",
+   "id": "w790041209.0/11/0",
+   "kind": "mapped",
+   "seed": 3826824199,
+   "street": "Rue Hertel"
+  },
+  {
+   "a": [
+    1112.37,
+    748.51
+   ],
+   "b": [
+    1110.4,
+    741.49
+   ],
+   "building": "w790041209.0",
+   "category": "bank",
+   "chain": "Q2933350",
+   "id": "w790041209.0/11/1",
+   "kind": "mapped",
+   "seed": 3782121575,
+   "street": "Rue Hertel"
+  },
+  {
+   "a": [
+    1110.4,
+    741.49
+   ],
+   "b": [
+    1108.44,
+    734.47
+   ],
+   "building": "w790041209.0",
+   "category": "restaurant",
+   "id": "w790041209.0/11/2",
+   "kind": "mapped",
+   "seed": 597586946,
+   "street": "Rue Hertel"
+  },
+  {
+   "a": [
+    1056.45,
+    617.99
+   ],
+   "b": [
+    1056.97,
+    624.92
+   ],
+   "building": "w790041211.0",
+   "category": "cafe",
+   "id": "w790041211.0/4/0",
+   "kind": "mapped",
+   "seed": 3432571529,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1057.48,
+    631.85
+   ],
+   "b": [
+    1057.99,
+    638.78
+   ],
+   "building": "w790041211.0",
+   "category": "bank",
+   "chain": "Q634298",
+   "id": "w790041211.0/4/2",
+   "kind": "mapped",
+   "seed": 1280577907,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1057.11,
+    657.57
+   ],
+   "b": [
+    1057.64,
+    664.28
+   ],
+   "building": "w790041212.0",
+   "category": "health",
+   "id": "w790041212.0/2/1",
+   "kind": "mapped",
+   "seed": 4268037003,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    977.51,
+    508.66
+   ],
+   "b": [
+    977.27,
+    499.55
+   ],
+   "building": "w790041213.0",
+   "category": "restaurant",
+   "id": "w790041213.0/0/1",
+   "kind": "mapped",
+   "seed": 1013998503,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    984.75,
+    541.52
+   ],
+   "b": [
+    984.64,
+    535.03
+   ],
+   "building": "w790041214.0",
+   "category": "restaurant",
+   "id": "w790041214.0/0/0",
+   "kind": "filler",
+   "seed": 3651254620,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    984.64,
+    535.03
+   ],
+   "b": [
+    984.54,
+    528.54
+   ],
+   "building": "w790041214.0",
+   "category": "restaurant",
+   "id": "w790041214.0/0/1",
+   "kind": "filler",
+   "seed": 3254005769,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    967.5,
+    332.09
+   ],
+   "b": [
+    967.17,
+    323.95
+   ],
+   "building": "w790041215.0",
+   "category": "auto",
+   "chain": "Q3393358",
+   "id": "w790041215.0/4/1",
+   "kind": "mapped",
+   "seed": 3536175806,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    959.11,
+    295.41
+   ],
+   "b": [
+    958.83,
+    288.46
+   ],
+   "building": "w790041216.0",
+   "category": "shop",
+   "id": "w790041216.0/0/1",
+   "kind": "mapped",
+   "seed": 1629345023,
+   "street": "Boulevard Labelle"
+  },
+  {
+   "a": [
+    1236.94,
+    777.77
+   ],
+   "b": [
+    1229.08,
+    780.01
+   ],
+   "building": "w932198220.0",
+   "category": "hair_beauty",
+   "id": "w932198220.0/2/1",
+   "kind": "mapped",
+   "seed": 1624276903,
+   "street": "Chemin de la Grande-Côte"
+  },
+  {
+   "a": [
+    1229.08,
+    780.01
+   ],
+   "b": [
+    1221.22,
+    782.25
+   ],
+   "building": "w932198220.0",
+   "category": "clothes",
+   "id": "w932198220.0/2/2",
+   "kind": "mapped",
+   "seed": 1533602983,
+   "street": "Chemin de la Grande-Côte"
+  }
+ ],
+ "schema_version": 0,
+ "units": "metres, x east, z south; a to b runs along the face with the street on the right"
+}

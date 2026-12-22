@@ -1,0 +1,56 @@
+{
+ "attribution": [
+  "© OpenStreetMap contributors",
+  "Elevation: High Resolution Digital Elevation Model (HRDEM), Natural Resources Canada, Open Government Licence - Canada"
+ ],
+ "authors": [
+  "Code 430 contributors"
+ ],
+ "build": {
+  "importer": "46cef816a835",
+  "inputs": {
+   "bridges": "2026-12-22T21:48:30Z",
+   "buildings": "2026-12-22T21:47:32Z",
+   "entrances": "2026-12-22T21:49:31Z",
+   "parking": "2026-12-22T21:49:31Z",
+   "roads": "2026-12-22T21:46:31Z",
+   "services": "2026-12-22T21:49:31Z",
+   "storefronts": "2026-12-22T21:49:31Z",
+   "vegetation": "2026-12-22T21:49:31Z",
+   "water": "2026-12-22T21:47:32Z"
+  }
+ },
+ "dependencies": [],
+ "description": "Generated from OpenStreetMap by tools/osm_import. Roads, junctions, and terrain for one district.",
+ "engine_api": 0,
+ "id": "code430.montreal-sainte-therese",
+ "license": "ODbL-1.0",
+ "map": {
+  "bbox": [
+   45.6116886,
+   -73.8679552,
+   45.6573008,
+   -73.8029378
+  ],
+  "border": {
+   "chunks": [
+    -7,
+    -14,
+    7,
+    0
+   ]
+  },
+  "crs": "EPSG:32618",
+  "grid_rotation_deg": -45.0,
+  "origin": {
+   "easting": 592033.0,
+   "lat": 45.6229249,
+   "lon": -73.8194314,
+   "northing": 5052831.0
+  }
+ },
+ "name": "Montreal Sainte-Thérèse",
+ "schema_version": 0,
+ "type": "map",
+ "version": "0.1.0"
+}

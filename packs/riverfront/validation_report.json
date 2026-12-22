@@ -1,0 +1,3821 @@
+{
+ "components": [
+  {
+   "classes": {
+    "motorway": 6,
+    "motorway_link": 7,
+    "parking": 256,
+    "primary": 85,
+    "primary_link": 15,
+    "residential": 346,
+    "secondary": 89,
+    "secondary_link": 6,
+    "service": 215,
+    "tertiary": 20
+   },
+   "edges": 1045,
+   "likely_cause": "main network",
+   "nodes": 766,
+   "sample_names": [
+    "1re Avenue",
+    "2e Avenue",
+    "3e Avenue",
+    "4e Avenue",
+    "5e Avenue",
+    "6e Avenue",
+    "9e Avenue",
+    "Autoroute des Laurentides"
+   ],
+   "sample_way_ids": [
+    23322912,
+    23348391,
+    23502024,
+    23526430,
+    23796392,
+    25124223,
+    25124240,
+    25124241
+   ],
+   "touches_bbox_edge": true
+  },
+  {
+   "classes": {
+    "residential": 20
+   },
+   "edges": 20,
+   "likely_cause": "cut by bbox edge",
+   "nodes": 20,
+   "sample_names": [
+    "Avenue Hiwatha",
+    "Avenue Kawartha",
+    "Avenue Kepawa",
+    "Avenue Nipigon",
+    "Boulevard Mattawa",
+    "Rue Kioka",
+    "Rue Winona"
+   ],
+   "sample_way_ids": [
+    45800051,
+    45800055,
+    45800056,
+    45800058,
+    45800060,
+    45800066,
+    504408858,
+    504408860
+   ],
+   "touches_bbox_edge": true
+  },
+  {
+   "classes": {
+    "motorway": 5,
+    "motorway_link": 3
+   },
+   "edges": 8,
+   "likely_cause": "cut by bbox edge",
+   "nodes": 9,
+   "sample_names": [
+    "Autoroute des Laurentides"
+   ],
+   "sample_way_ids": [
+    23482659,
+    23526404,
+    438345284,
+    455247754,
+    676836223,
+    936532420,
+    1087239530,
+    1087239531
+   ],
+   "touches_bbox_edge": true
+  }
+ ],
+ "dead_ends": {
+  "bbox_edge": [
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1085456215.0",
+    "name": "Croissant Corno",
+    "node_id": "b1",
+    "osm_node_id": 0,
+    "osm_way_id": 1085456215,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1289389245.0",
+    "name": "Rue Edgewood",
+    "node_id": "b10",
+    "osm_node_id": 0,
+    "osm_way_id": 1289389245,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1289389246.0",
+    "name": "Rue Fairway",
+    "node_id": "b11",
+    "osm_node_id": 0,
+    "osm_way_id": 1289389246,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w233925634.0",
+    "name": "Boulevard Labelle",
+    "node_id": "b12",
+    "osm_node_id": 0,
+    "osm_way_id": 233925634,
+    "road_class": "primary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w23482659.0",
+    "name": "Autoroute des Laurentides",
+    "node_id": "b13",
+    "osm_node_id": 0,
+    "osm_way_id": 23482659,
+    "road_class": "motorway"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w23526430.2",
+    "name": "Boulevard du Curé-Boivin",
+    "node_id": "b14",
+    "osm_node_id": 0,
+    "osm_way_id": 23526430,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w25124223.0b1",
+    "name": "Rue de l'Obier",
+    "node_id": "b15",
+    "osm_node_id": 0,
+    "osm_way_id": 25124223,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w25124223.0b2",
+    "name": "Rue de l'Obier",
+    "node_id": "b16",
+    "osm_node_id": 0,
+    "osm_way_id": 25124223,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w26579473.0",
+    "name": "Rue Pariseau",
+    "node_id": "b17",
+    "osm_node_id": 0,
+    "osm_way_id": 26579473,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40384372.0",
+    "name": "Rue Fairway",
+    "node_id": "b18",
+    "osm_node_id": 0,
+    "osm_way_id": 40384372,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40386124.2",
+    "name": "Rue Chapleau",
+    "node_id": "b19",
+    "osm_node_id": 0,
+    "osm_way_id": 40386124,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1087239575.0",
+    "name": null,
+    "node_id": "b2",
+    "osm_node_id": 0,
+    "osm_way_id": 1087239575,
+    "road_class": "motorway_link"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40414832.0",
+    "name": "Rue Willowdale",
+    "node_id": "b20",
+    "osm_node_id": 0,
+    "osm_way_id": 40414832,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40513201.0",
+    "name": "Rue Northview",
+    "node_id": "b21",
+    "osm_node_id": 0,
+    "osm_way_id": 40513201,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40513201.2",
+    "name": "Rue Northview",
+    "node_id": "b22",
+    "osm_node_id": 0,
+    "osm_way_id": 40513201,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40514437.0",
+    "name": "Rue Westgate Ouest",
+    "node_id": "b23",
+    "osm_node_id": 0,
+    "osm_way_id": 40514437,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40610491.0",
+    "name": "Pont Marius-Dufresne",
+    "node_id": "b24",
+    "osm_node_id": 0,
+    "osm_way_id": 40610491,
+    "road_class": "primary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42411212.1",
+    "name": "Rue Pasteur",
+    "node_id": "b25",
+    "osm_node_id": 0,
+    "osm_way_id": 42411212,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42411216.0",
+    "name": "Rue Pascal",
+    "node_id": "b26",
+    "osm_node_id": 0,
+    "osm_way_id": 42411216,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42411815.0",
+    "name": "Rue Pelchat",
+    "node_id": "b27",
+    "osm_node_id": 0,
+    "osm_way_id": 42411815,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42455536.0",
+    "name": "Rue Jacques-Godbout",
+    "node_id": "b28",
+    "osm_node_id": 0,
+    "osm_way_id": 42455536,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42455546.1",
+    "name": "Rue Alain-Grandbois",
+    "node_id": "b29",
+    "osm_node_id": 0,
+    "osm_way_id": 42455546,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1087239577.0",
+    "name": "Autoroute des Laurentides",
+    "node_id": "b3",
+    "osm_node_id": 0,
+    "osm_way_id": 1087239577,
+    "road_class": "motorway"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42459038.2",
+    "name": "Avenue de Colombier",
+    "node_id": "b30",
+    "osm_node_id": 0,
+    "osm_way_id": 42459038,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42461327.1",
+    "name": "Rue Courcelles",
+    "node_id": "b31",
+    "osm_node_id": 0,
+    "osm_way_id": 42461327,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42461329.0",
+    "name": "Rue Courval",
+    "node_id": "b32",
+    "osm_node_id": 0,
+    "osm_way_id": 42461329,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42461828.1",
+    "name": "Rue Claudel",
+    "node_id": "b33",
+    "osm_node_id": 0,
+    "osm_way_id": 42461828,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w42461836.2",
+    "name": "Rue de Champfleury",
+    "node_id": "b34",
+    "osm_node_id": 0,
+    "osm_way_id": 42461836,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w428806473.2",
+    "name": "Avenue des Commissaires",
+    "node_id": "b35",
+    "osm_node_id": 0,
+    "osm_way_id": 428806473,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w438345284.0",
+    "name": null,
+    "node_id": "b36",
+    "osm_node_id": 0,
+    "osm_way_id": 438345284,
+    "road_class": "motorway_link"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w455247754.0",
+    "name": "Autoroute des Laurentides",
+    "node_id": "b37",
+    "osm_node_id": 0,
+    "osm_way_id": 455247754,
+    "road_class": "motorway"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w455247757.0",
+    "name": "Autoroute des Laurentides",
+    "node_id": "b38",
+    "osm_node_id": 0,
+    "osm_way_id": 455247757,
+    "road_class": "motorway"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w45800807.0",
+    "name": "Rue Westgate Est",
+    "node_id": "b39",
+    "osm_node_id": 0,
+    "osm_way_id": 45800807,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1090363360.0",
+    "name": "Boulevard Labelle",
+    "node_id": "b4",
+    "osm_node_id": 0,
+    "osm_way_id": 1090363360,
+    "road_class": "primary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w46226458.0",
+    "name": "Chemin de l'Île-de-Mai",
+    "node_id": "b40",
+    "osm_node_id": 0,
+    "osm_way_id": 46226458,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w46270910.4",
+    "name": "Rue des Mélèzes",
+    "node_id": "b41",
+    "osm_node_id": 0,
+    "osm_way_id": 46270910,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w595203621.1",
+    "name": "Boulevard Mattawa",
+    "node_id": "b42",
+    "osm_node_id": 0,
+    "osm_way_id": 595203621,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w674530023.0",
+    "name": "Chemin de la Grande-Côte",
+    "node_id": "b43",
+    "osm_node_id": 0,
+    "osm_way_id": 674530023,
+    "road_class": "secondary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w676602468.2",
+    "name": "Montée Sanche",
+    "node_id": "b44",
+    "osm_node_id": 0,
+    "osm_way_id": 676602468,
+    "road_class": "tertiary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w936733004.0",
+    "name": "Voie d'accès Curé-Boivin",
+    "node_id": "b45",
+    "osm_node_id": 0,
+    "osm_way_id": 936733004,
+    "road_class": "tertiary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1090508870.20",
+    "name": null,
+    "node_id": "b5",
+    "osm_node_id": 0,
+    "osm_way_id": 1090508870,
+    "road_class": "service"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1090628956.2",
+    "name": "Chemin de la Grande-Côte",
+    "node_id": "b6",
+    "osm_node_id": 0,
+    "osm_way_id": 1090628956,
+    "road_class": "secondary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1090847978.5",
+    "name": "Boulevard de Châteauneuf",
+    "node_id": "b7",
+    "osm_node_id": 0,
+    "osm_way_id": 1090847978,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1090851467.1",
+    "name": "Avenue Adrien-Chartrand",
+    "node_id": "b8",
+    "osm_node_id": 0,
+    "osm_way_id": 1090851467,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w1092077667.1",
+    "name": "Rue Pellerin",
+    "node_id": "b9",
+    "osm_node_id": 0,
+    "osm_way_id": 1092077667,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w287417008.0",
+    "name": null,
+    "node_id": "n2498497099",
+    "osm_node_id": 2498497099,
+    "osm_way_id": 287417008,
+    "road_class": "service"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w504408864.0",
+    "name": "Avenue Kepawa",
+    "node_id": "n4945753029",
+    "osm_node_id": 4945753029,
+    "osm_way_id": 504408864,
+    "road_class": "residential"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w40386435.2",
+    "name": "Rue Fairfield",
+    "node_id": "n5232702295",
+    "osm_node_id": 5232702295,
+    "osm_way_id": 40386435,
+    "road_class": "residential"
+   }
+  ],
+  "declared_noexit": [
+   {
+    "category": "declared_noexit",
+    "edge_id": "w1522567715.0",
+    "name": null,
+    "node_id": "n13882397049",
+    "osm_node_id": 13882397049,
+    "osm_way_id": 1522567715,
+    "road_class": "service"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w39974003.0",
+    "name": "Rue Oliver",
+    "node_id": "n480261370",
+    "osm_node_id": 480261370,
+    "osm_way_id": 39974003,
+    "road_class": "residential"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w40115283.0",
+    "name": "Rue de l'Île-Bélair Ouest",
+    "node_id": "n482795087",
+    "osm_node_id": 482795087,
+    "osm_way_id": 40115283,
+    "road_class": "residential"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w40115285.0",
+    "name": "Rue Louis-Philippe-Hébert",
+    "node_id": "n482795099",
+    "osm_node_id": 482795099,
+    "osm_way_id": 40115285,
+    "road_class": "residential"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w40115293.0",
+    "name": null,
+    "node_id": "n482795125",
+    "osm_node_id": 482795125,
+    "osm_way_id": 40115293,
+    "road_class": "service"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w1203517122.0",
+    "name": "Chemin de l'Île-Malouin",
+    "node_id": "n529744676",
+    "osm_node_id": 529744676,
+    "osm_way_id": 1203517122,
+    "road_class": "residential"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w45795564.0",
+    "name": "Rue Chambrier",
+    "node_id": "n583074803",
+    "osm_node_id": 583074803,
+    "osm_way_id": 45795564,
+    "road_class": "residential"
+   },
+   {
+    "category": "declared_noexit",
+    "edge_id": "w1091826207.1",
+    "name": null,
+    "node_id": "n9999459175",
+    "osm_node_id": 9999459175,
+    "osm_way_id": 1091826207,
+    "road_class": "service"
+   }
+  ],
+  "likely_real": [
+   {
+    "category": "likely_real",
+    "edge_id": "w1092077678.0",
+    "name": null,
+    "node_id": "n10001769675",
+    "osm_node_id": 10001769675,
+    "osm_way_id": 1092077678,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1092077724.0",
+    "name": null,
+    "node_id": "n10001769914",
+    "osm_node_id": 10001769914,
+    "osm_way_id": 1092077724,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711824.0",
+    "name": null,
+    "node_id": "n10210095798",
+    "osm_node_id": 10210095798,
+    "osm_way_id": 1091711824,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w39973935.0",
+    "name": "Rue Tallwood",
+    "node_id": "n10233516745",
+    "osm_node_id": 10233516745,
+    "osm_way_id": 39973935,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1471609140.1",
+    "name": null,
+    "node_id": "n13503771967",
+    "osm_node_id": 13503771967,
+    "osm_way_id": 1471609140,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1471609144.0",
+    "name": null,
+    "node_id": "n13503771976",
+    "osm_node_id": 13503771976,
+    "osm_way_id": 1471609144,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w25124241.0",
+    "name": "Rue Hamilton",
+    "node_id": "n273592689",
+    "osm_node_id": 273592689,
+    "osm_way_id": 25124241,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w287417067.1",
+    "name": null,
+    "node_id": "n2910180482",
+    "osm_node_id": 2910180482,
+    "osm_way_id": 287417067,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w45800058.0",
+    "name": "Rue Kioka",
+    "node_id": "n3063102825",
+    "osm_node_id": 3063102825,
+    "osm_way_id": 45800058,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w39849791.0",
+    "name": "Rue York",
+    "node_id": "n477760686",
+    "osm_node_id": 477760686,
+    "osm_way_id": 39849791,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w39850138.0",
+    "name": "Rue Oriole",
+    "node_id": "n477770238",
+    "osm_node_id": 477770238,
+    "osm_way_id": 39850138,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w39853460.0",
+    "name": "Rue Riverview",
+    "node_id": "n477811026",
+    "osm_node_id": 477811026,
+    "osm_way_id": 39853460,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w39959063.0",
+    "name": "Rue Thorncliffe Ouest",
+    "node_id": "n479900800",
+    "osm_node_id": 479900800,
+    "osm_way_id": 39959063,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40115255.0",
+    "name": "Rue de l'Île-Bélair Est",
+    "node_id": "n482794972",
+    "osm_node_id": 482794972,
+    "osm_way_id": 40115255,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40376805.0",
+    "name": "Rue Sunnyside",
+    "node_id": "n487829134",
+    "osm_node_id": 487829134,
+    "osm_way_id": 40376805,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40377369.0",
+    "name": "Rue Elizabeth",
+    "node_id": "n487848255",
+    "osm_node_id": 487848255,
+    "osm_way_id": 40377369,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w541040020.0",
+    "name": "Rue Elizabeth",
+    "node_id": "n487849497",
+    "osm_node_id": 487849497,
+    "osm_way_id": 541040020,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40514450.0",
+    "name": "Rue Westgate",
+    "node_id": "n491408086",
+    "osm_node_id": 491408086,
+    "osm_way_id": 40514450,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40519567.0",
+    "name": "Rue du Sumac",
+    "node_id": "n491447538",
+    "osm_node_id": 491447538,
+    "osm_way_id": 40519567,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w218500308.0",
+    "name": "Rue Forestwood",
+    "node_id": "n491447586",
+    "osm_node_id": 491447586,
+    "osm_way_id": 218500308,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40519575.0",
+    "name": "Rue Forestwood",
+    "node_id": "n491447614",
+    "osm_node_id": 491447614,
+    "osm_way_id": 40519575,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40522286.0",
+    "name": "Rue Filiatrault",
+    "node_id": "n491481178",
+    "osm_node_id": 491481178,
+    "osm_way_id": 40522286,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1205492203.0",
+    "name": "Chemin de l'Île-Morris",
+    "node_id": "n4945744515",
+    "osm_node_id": 4945744515,
+    "osm_way_id": 1205492203,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w504408858.0",
+    "name": "Avenue Nipigon",
+    "node_id": "n4945753024",
+    "osm_node_id": 4945753024,
+    "osm_way_id": 504408858,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w504408860.0",
+    "name": "Rue Winona",
+    "node_id": "n4945753026",
+    "osm_node_id": 4945753026,
+    "osm_way_id": 504408860,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w504408862.0",
+    "name": "Avenue Nipigon",
+    "node_id": "n4945753028",
+    "osm_node_id": 4945753028,
+    "osm_way_id": 504408862,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w504408864.1",
+    "name": "Avenue Kepawa",
+    "node_id": "n4945753031",
+    "osm_node_id": 4945753031,
+    "osm_way_id": 504408864,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090977485.0",
+    "name": "Boulevard du Curé-Boivin",
+    "node_id": "n529491888",
+    "osm_node_id": 529491888,
+    "osm_way_id": 1090977485,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42411819.0",
+    "name": "Impasse des Patriotes",
+    "node_id": "n529498395",
+    "osm_node_id": 529498395,
+    "osm_way_id": 42411819,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1092077761.0",
+    "name": "Rue Pelletier",
+    "node_id": "n529514937",
+    "osm_node_id": 529514937,
+    "osm_way_id": 1092077761,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42413428.0",
+    "name": "Rue Pépin",
+    "node_id": "n529514945",
+    "osm_node_id": 529514945,
+    "osm_way_id": 42413428,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42413430.0",
+    "name": "Rue Picard",
+    "node_id": "n529514953",
+    "osm_node_id": 529514953,
+    "osm_way_id": 42413430,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42413433.0",
+    "name": "5e Avenue",
+    "node_id": "n529514986",
+    "osm_node_id": 529514986,
+    "osm_way_id": 42413433,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42423453.0",
+    "name": "Rue Marie-Rose",
+    "node_id": "n529659307",
+    "osm_node_id": 529659307,
+    "osm_way_id": 42423453,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090629276.2",
+    "name": "Chemin de l'Île-de-Mai",
+    "node_id": "n529744648",
+    "osm_node_id": 529744648,
+    "osm_way_id": 1090629276,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w42455541.0",
+    "name": "Rue Chauvenet",
+    "node_id": "n529997666",
+    "osm_node_id": 529997666,
+    "osm_way_id": 42455541,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w45800056.0",
+    "name": "Avenue Hiwatha",
+    "node_id": "n583085047",
+    "osm_node_id": 583085047,
+    "osm_way_id": 45800056,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w45800055.0",
+    "name": "Avenue Kawartha",
+    "node_id": "n583085049",
+    "osm_node_id": 583085049,
+    "osm_way_id": 45800055,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w45800051.0",
+    "name": "Avenue Kawartha",
+    "node_id": "n583085053",
+    "osm_node_id": 583085053,
+    "osm_way_id": 45800051,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w45800060.0",
+    "name": "Avenue Hiwatha",
+    "node_id": "n583085056",
+    "osm_node_id": 583085056,
+    "osm_way_id": 45800060,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w46226462.0",
+    "name": "Rue Crestwood",
+    "node_id": "n589526545",
+    "osm_node_id": 589526545,
+    "osm_way_id": 46226462,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090475356.3",
+    "name": "Chemin du Manoir",
+    "node_id": "n6127143042",
+    "osm_node_id": 6127143042,
+    "osm_way_id": 1090475356,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w934497492.0",
+    "name": null,
+    "node_id": "n8660771663",
+    "osm_node_id": 8660771663,
+    "osm_way_id": 934497492,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w936697861.0",
+    "name": null,
+    "node_id": "n8679444794",
+    "osm_node_id": 8679444794,
+    "osm_way_id": 936697861,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1205492201.1",
+    "name": "Chemin des Îles",
+    "node_id": "n9180937672",
+    "osm_node_id": 9180937672,
+    "osm_way_id": 1205492201,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090363243.0",
+    "name": null,
+    "node_id": "n9987266669",
+    "osm_node_id": 9987266669,
+    "osm_way_id": 1090363243,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090363244.0",
+    "name": null,
+    "node_id": "n9987266671",
+    "osm_node_id": 9987266671,
+    "osm_way_id": 1090363244,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090461416.0",
+    "name": null,
+    "node_id": "n9988094077",
+    "osm_node_id": 9988094077,
+    "osm_way_id": 1090461416,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090628887.0",
+    "name": null,
+    "node_id": "n9989547001",
+    "osm_node_id": 9989547001,
+    "osm_way_id": 1090628887,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090628947.1",
+    "name": null,
+    "node_id": "n9989547303",
+    "osm_node_id": 9989547303,
+    "osm_way_id": 1090628947,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090628948.0",
+    "name": null,
+    "node_id": "n9989547304",
+    "osm_node_id": 9989547304,
+    "osm_way_id": 1090628948,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090628949.0",
+    "name": null,
+    "node_id": "n9989547306",
+    "osm_node_id": 9989547306,
+    "osm_way_id": 1090628949,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1090628976.0",
+    "name": null,
+    "node_id": "n9989547494",
+    "osm_node_id": 9989547494,
+    "osm_way_id": 1090628976,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711825.0",
+    "name": null,
+    "node_id": "n9998502660",
+    "osm_node_id": 9998502660,
+    "osm_way_id": 1091711825,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711829.0",
+    "name": null,
+    "node_id": "n9998502679",
+    "osm_node_id": 9998502679,
+    "osm_way_id": 1091711829,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711830.0",
+    "name": null,
+    "node_id": "n9998502681",
+    "osm_node_id": 9998502681,
+    "osm_way_id": 1091711830,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711842.0",
+    "name": null,
+    "node_id": "n9998502699",
+    "osm_node_id": 9998502699,
+    "osm_way_id": 1091711842,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711843.0",
+    "name": null,
+    "node_id": "n9998502701",
+    "osm_node_id": 9998502701,
+    "osm_way_id": 1091711843,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711844.0",
+    "name": null,
+    "node_id": "n9998502704",
+    "osm_node_id": 9998502704,
+    "osm_way_id": 1091711844,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711845.0",
+    "name": null,
+    "node_id": "n9998502706",
+    "osm_node_id": 9998502706,
+    "osm_way_id": 1091711845,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091711846.0",
+    "name": null,
+    "node_id": "n9998502708",
+    "osm_node_id": 9998502708,
+    "osm_way_id": 1091711846,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709419.2",
+    "name": null,
+    "node_id": "n9998513226",
+    "osm_node_id": 9998513226,
+    "osm_way_id": 1091709419,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709422.0",
+    "name": null,
+    "node_id": "n9998513241",
+    "osm_node_id": 9998513241,
+    "osm_way_id": 1091709422,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709426.0",
+    "name": null,
+    "node_id": "n9998513249",
+    "osm_node_id": 9998513249,
+    "osm_way_id": 1091709426,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709433.0",
+    "name": null,
+    "node_id": "n9998513269",
+    "osm_node_id": 9998513269,
+    "osm_way_id": 1091709433,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709436.0",
+    "name": null,
+    "node_id": "n9998513274",
+    "osm_node_id": 9998513274,
+    "osm_way_id": 1091709436,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091709437.0",
+    "name": null,
+    "node_id": "n9998513276",
+    "osm_node_id": 9998513276,
+    "osm_way_id": 1091709437,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826121.0",
+    "name": null,
+    "node_id": "n9999458591",
+    "osm_node_id": 9999458591,
+    "osm_way_id": 1091826121,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826123.0",
+    "name": null,
+    "node_id": "n9999458595",
+    "osm_node_id": 9999458595,
+    "osm_way_id": 1091826123,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w437382459.0",
+    "name": "Carré Dubois",
+    "node_id": "n9999459005",
+    "osm_node_id": 9999459005,
+    "osm_way_id": 437382459,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826208.1",
+    "name": null,
+    "node_id": "n9999459177",
+    "osm_node_id": 9999459177,
+    "osm_way_id": 1091826208,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826212.0",
+    "name": null,
+    "node_id": "n9999459184",
+    "osm_node_id": 9999459184,
+    "osm_way_id": 1091826212,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826213.0",
+    "name": null,
+    "node_id": "n9999459185",
+    "osm_node_id": 9999459185,
+    "osm_way_id": 1091826213,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826214.0",
+    "name": null,
+    "node_id": "n9999459187",
+    "osm_node_id": 9999459187,
+    "osm_way_id": 1091826214,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826226.0",
+    "name": null,
+    "node_id": "n9999459224",
+    "osm_node_id": 9999459224,
+    "osm_way_id": 1091826226,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826235.0",
+    "name": null,
+    "node_id": "n9999459252",
+    "osm_node_id": 9999459252,
+    "osm_way_id": 1091826235,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826236.0",
+    "name": null,
+    "node_id": "n9999459255",
+    "osm_node_id": 9999459255,
+    "osm_way_id": 1091826236,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826237.0",
+    "name": null,
+    "node_id": "n9999459257",
+    "osm_node_id": 9999459257,
+    "osm_way_id": 1091826237,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826239.1",
+    "name": null,
+    "node_id": "n9999459267",
+    "osm_node_id": 9999459267,
+    "osm_way_id": 1091826239,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826243.0",
+    "name": null,
+    "node_id": "n9999459292",
+    "osm_node_id": 9999459292,
+    "osm_way_id": 1091826243,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826246.0",
+    "name": null,
+    "node_id": "n9999459301",
+    "osm_node_id": 9999459301,
+    "osm_way_id": 1091826246,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826272.0",
+    "name": null,
+    "node_id": "n9999459367",
+    "osm_node_id": 9999459367,
+    "osm_way_id": 1091826272,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1116321694.0",
+    "name": null,
+    "node_id": "n9999459583",
+    "osm_node_id": 9999459583,
+    "osm_way_id": 1116321694,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826343.0",
+    "name": null,
+    "node_id": "n9999459584",
+    "osm_node_id": 9999459584,
+    "osm_way_id": 1091826343,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826344.0",
+    "name": null,
+    "node_id": "n9999459585",
+    "osm_node_id": 9999459585,
+    "osm_way_id": 1091826344,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091826355.0",
+    "name": null,
+    "node_id": "n9999459629",
+    "osm_node_id": 9999459629,
+    "osm_way_id": 1091826355,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w40450672.0",
+    "name": "Place Ducharme",
+    "node_id": "n9999713434",
+    "osm_node_id": 9999713434,
+    "osm_way_id": 40450672,
+    "road_class": "residential"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091869735.0",
+    "name": null,
+    "node_id": "n9999852208",
+    "osm_node_id": 9999852208,
+    "osm_way_id": 1091869735,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091869736.0",
+    "name": null,
+    "node_id": "n9999852211",
+    "osm_node_id": 9999852211,
+    "osm_way_id": 1091869736,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091869737.0",
+    "name": null,
+    "node_id": "n9999852213",
+    "osm_node_id": 9999852213,
+    "osm_way_id": 1091869737,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1091869767.0",
+    "name": null,
+    "node_id": "n9999852451",
+    "osm_node_id": 9999852451,
+    "osm_way_id": 1091869767,
+    "road_class": "service"
+   }
+  ],
+  "parking": [
+   {
+    "category": "parking",
+    "edge_id": "w1222587813.0",
+    "name": null,
+    "node_id": "n11339345037",
+    "osm_node_id": 11339345037,
+    "osm_way_id": 1222587813,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1222587814.0",
+    "name": null,
+    "node_id": "n11339345038",
+    "osm_node_id": 11339345038,
+    "osm_way_id": 1222587814,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1231534172.0",
+    "name": null,
+    "node_id": "n11421438500",
+    "osm_node_id": 11421438500,
+    "osm_way_id": 1231534172,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1231534179.0",
+    "name": null,
+    "node_id": "n11421438558",
+    "osm_node_id": 11421438558,
+    "osm_way_id": 1231534179,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1231534180.0",
+    "name": null,
+    "node_id": "n11421438562",
+    "osm_node_id": 11421438562,
+    "osm_way_id": 1231534180,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1231541487.0",
+    "name": null,
+    "node_id": "n11421473577",
+    "osm_node_id": 11421473577,
+    "osm_way_id": 1231541487,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w287417069.0",
+    "name": null,
+    "node_id": "n2910180481",
+    "osm_node_id": 2910180481,
+    "osm_way_id": 287417069,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w653821141.1",
+    "name": null,
+    "node_id": "n6127189998",
+    "osm_node_id": 6127189998,
+    "osm_way_id": 653821141,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w653821142.1",
+    "name": null,
+    "node_id": "n6127189999",
+    "osm_node_id": 6127189999,
+    "osm_way_id": 653821142,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w653821137.0",
+    "name": null,
+    "node_id": "n6127190008",
+    "osm_node_id": 6127190008,
+    "osm_way_id": 653821137,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w700676037.0",
+    "name": null,
+    "node_id": "n6579961596",
+    "osm_node_id": 6579961596,
+    "osm_way_id": 700676037,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w934759874.1",
+    "name": null,
+    "node_id": "n8662744352",
+    "osm_node_id": 8662744352,
+    "osm_way_id": 934759874,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w935094768.0",
+    "name": null,
+    "node_id": "n8665318379",
+    "osm_node_id": 8665318379,
+    "osm_way_id": 935094768,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w935094770.0",
+    "name": null,
+    "node_id": "n8665318391",
+    "osm_node_id": 8665318391,
+    "osm_way_id": 935094770,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w935094771.1",
+    "name": null,
+    "node_id": "n8665318396",
+    "osm_node_id": 8665318396,
+    "osm_way_id": 935094771,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w935094775.1",
+    "name": null,
+    "node_id": "n8665392840",
+    "osm_node_id": 8665392840,
+    "osm_way_id": 935094775,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090363269.0",
+    "name": null,
+    "node_id": "n9987266744",
+    "osm_node_id": 9987266744,
+    "osm_way_id": 1090363269,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461347.0",
+    "name": null,
+    "node_id": "n9988067692",
+    "osm_node_id": 9988067692,
+    "osm_way_id": 1090461347,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461376.0",
+    "name": null,
+    "node_id": "n9988093933",
+    "osm_node_id": 9988093933,
+    "osm_way_id": 1090461376,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461389.0",
+    "name": null,
+    "node_id": "n9988093979",
+    "osm_node_id": 9988093979,
+    "osm_way_id": 1090461389,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461390.0",
+    "name": null,
+    "node_id": "n9988093981",
+    "osm_node_id": 9988093981,
+    "osm_way_id": 1090461390,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461397.1",
+    "name": null,
+    "node_id": "n9988093995",
+    "osm_node_id": 9988093995,
+    "osm_way_id": 1090461397,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461398.0",
+    "name": null,
+    "node_id": "n9988093998",
+    "osm_node_id": 9988093998,
+    "osm_way_id": 1090461398,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461399.5",
+    "name": null,
+    "node_id": "n9988094013",
+    "osm_node_id": 9988094013,
+    "osm_way_id": 1090461399,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461402.5",
+    "name": null,
+    "node_id": "n9988094027",
+    "osm_node_id": 9988094027,
+    "osm_way_id": 1090461402,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461403.0",
+    "name": null,
+    "node_id": "n9988094028",
+    "osm_node_id": 9988094028,
+    "osm_way_id": 1090461403,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461407.0",
+    "name": null,
+    "node_id": "n9988094045",
+    "osm_node_id": 9988094045,
+    "osm_way_id": 1090461407,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461408.0",
+    "name": null,
+    "node_id": "n9988094047",
+    "osm_node_id": 9988094047,
+    "osm_way_id": 1090461408,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461409.0",
+    "name": null,
+    "node_id": "n9988094049",
+    "osm_node_id": 9988094049,
+    "osm_way_id": 1090461409,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461411.0",
+    "name": null,
+    "node_id": "n9988094057",
+    "osm_node_id": 9988094057,
+    "osm_way_id": 1090461411,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090461413.2",
+    "name": null,
+    "node_id": "n9988094070",
+    "osm_node_id": 9988094070,
+    "osm_way_id": 1090461413,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468506.0",
+    "name": null,
+    "node_id": "n9988141237",
+    "osm_node_id": 9988141237,
+    "osm_way_id": 1090468506,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468511.0",
+    "name": null,
+    "node_id": "n9988141264",
+    "osm_node_id": 9988141264,
+    "osm_way_id": 1090468511,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468512.0",
+    "name": null,
+    "node_id": "n9988141267",
+    "osm_node_id": 9988141267,
+    "osm_way_id": 1090468512,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468519.0",
+    "name": null,
+    "node_id": "n9988152929",
+    "osm_node_id": 9988152929,
+    "osm_way_id": 1090468519,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468528.0",
+    "name": null,
+    "node_id": "n9988152970",
+    "osm_node_id": 9988152970,
+    "osm_way_id": 1090468528,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468529.0",
+    "name": null,
+    "node_id": "n9988152978",
+    "osm_node_id": 9988152978,
+    "osm_way_id": 1090468529,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468532.0",
+    "name": null,
+    "node_id": "n9988152990",
+    "osm_node_id": 9988152990,
+    "osm_way_id": 1090468532,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090468532.1",
+    "name": null,
+    "node_id": "n9988152991",
+    "osm_node_id": 9988152991,
+    "osm_way_id": 1090468532,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090475358.0",
+    "name": null,
+    "node_id": "n9988170715",
+    "osm_node_id": 9988170715,
+    "osm_way_id": 1090475358,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502856.0",
+    "name": null,
+    "node_id": "n9988386080",
+    "osm_node_id": 9988386080,
+    "osm_way_id": 1090502856,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502857.2",
+    "name": null,
+    "node_id": "n9988386085",
+    "osm_node_id": 9988386085,
+    "osm_way_id": 1090502857,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502883.2",
+    "name": null,
+    "node_id": "n9988399444",
+    "osm_node_id": 9988399444,
+    "osm_way_id": 1090502883,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502908.0",
+    "name": null,
+    "node_id": "n9988399619",
+    "osm_node_id": 9988399619,
+    "osm_way_id": 1090502908,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502914.0",
+    "name": null,
+    "node_id": "n9988399693",
+    "osm_node_id": 9988399693,
+    "osm_way_id": 1090502914,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090502915.0",
+    "name": null,
+    "node_id": "n9988399695",
+    "osm_node_id": 9988399695,
+    "osm_way_id": 1090502915,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090508897.0",
+    "name": null,
+    "node_id": "n9988449002",
+    "osm_node_id": 9988449002,
+    "osm_way_id": 1090508897,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1090508923.0",
+    "name": null,
+    "node_id": "n9988449116",
+    "osm_node_id": 9988449116,
+    "osm_way_id": 1090508923,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1091709424.0",
+    "name": null,
+    "node_id": "n9998513247",
+    "osm_node_id": 9998513247,
+    "osm_way_id": 1091709424,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1091709431.0",
+    "name": null,
+    "node_id": "n9998513267",
+    "osm_node_id": 9998513267,
+    "osm_way_id": 1091709431,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1091709434.0",
+    "name": null,
+    "node_id": "n9998513270",
+    "osm_node_id": 9998513270,
+    "osm_way_id": 1091709434,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w1091709435.0",
+    "name": null,
+    "node_id": "n9998513272",
+    "osm_node_id": 9998513272,
+    "osm_way_id": 1091709435,
+    "road_class": "parking"
+   }
+  ],
+  "suspicious": []
+ },
+ "elevation": {
+  "aligned_dropped": 1,
+  "aligned_vertices": 86,
+  "anchorless_spans": 0,
+  "bound_conflicts": 0,
+  "clearance_raised": [
+   "w1099841977.0"
+  ],
+  "clearance_short": [
+   "w1099841977.0"
+  ],
+  "clearance_shortfalls": [],
+  "contaminated_vertices": 60,
+  "edges_over_grade": [],
+  "fixed_vertices": 53,
+  "free_vertices": 12420,
+  "inferred_bridges": [
+   {
+    "edge_id": "w1099841977.0",
+    "over_class": "primary",
+    "reason": "class",
+    "under_class": "parking",
+    "under_edge_id": "w1100729290.1"
+   }
+  ],
+  "max_residual_grade": 0.1201,
+  "max_shared_step": 0.72,
+  "max_y": 48.887,
+  "min_y": 20.669,
+  "share_followers": 6,
+  "share_rounds_exhausted": false,
+  "shared_deck_vertices": 25,
+  "shared_ground_vertices": 198,
+  "shared_groups": 105,
+  "shared_step_left": 0.159,
+  "tie_rounds": 4,
+  "vertices_clamped": 55
+ },
+ "junction_clusters": [
+  {
+   "max_arm_offset_m": 28.146,
+   "node_id": "c530287913",
+   "osm_node_ids": [
+    530287913,
+    530719171,
+    9988742711,
+    9988742757,
+    9988742761,
+    9988742780,
+    9988742781,
+    9988742782,
+    9988742787,
+    9988742791,
+    9988742793,
+    9988742794
+   ]
+  },
+  {
+   "max_arm_offset_m": 25.842,
+   "node_id": "c11166927626",
+   "osm_node_ids": [
+    4516787495,
+    4516787496,
+    4519733433,
+    4519733437,
+    4519733441,
+    4519733457,
+    9986515059,
+    11166927626
+   ]
+  },
+  {
+   "max_arm_offset_m": 24.856,
+   "node_id": "c10068419503",
+   "osm_node_ids": [
+    10068419503,
+    10068419507,
+    10074018988,
+    10074018997,
+    10074031463,
+    10074031471
+   ]
+  },
+  {
+   "max_arm_offset_m": 22.313,
+   "node_id": "c13503771964",
+   "osm_node_ids": [
+    3057688238,
+    3778817059,
+    8662744350,
+    8662744358,
+    13503771964
+   ]
+  },
+  {
+   "max_arm_offset_m": 22.234,
+   "node_id": "c489546242",
+   "osm_node_ids": [
+    489546242,
+    489582354,
+    9986513591,
+    9988093878,
+    9988093879
+   ]
+  },
+  {
+   "max_arm_offset_m": 20.419,
+   "node_id": "c254216198",
+   "osm_node_ids": [
+    254216198,
+    9992612590,
+    9999459176,
+    9999459186,
+    9999459188
+   ]
+  },
+  {
+   "max_arm_offset_m": 19.674,
+   "node_id": "c4697368504",
+   "osm_node_ids": [
+    4697368504,
+    4697368508,
+    6127143069,
+    9986515056,
+    9988093845,
+    9988093945,
+    9988152960,
+    9988152961
+   ]
+  },
+  {
+   "max_arm_offset_m": 19.006,
+   "node_id": "c10068325804",
+   "osm_node_ids": [
+    10068325804,
+    10074031266,
+    10074031267,
+    10074031275,
+    10075662033
+   ]
+  },
+  {
+   "max_arm_offset_m": 18.245,
+   "node_id": "c9988094035",
+   "osm_node_ids": [
+    9988094035,
+    9988094036,
+    9988094042,
+    9988094043,
+    9988141245,
+    9988141247,
+    9988141262
+   ]
+  },
+  {
+   "max_arm_offset_m": 18.071,
+   "node_id": "c9988715699",
+   "osm_node_ids": [
+    9988715699,
+    9988715704,
+    9989106767,
+    9989300007,
+    9989300009
+   ]
+  },
+  {
+   "max_arm_offset_m": 17.973,
+   "node_id": "c273592545",
+   "osm_node_ids": [
+    273592545,
+    489582646,
+    489582685,
+    589550245,
+    9986513532,
+    9986513534,
+    9986513535,
+    9987266477,
+    9987266478
+   ]
+  },
+  {
+   "max_arm_offset_m": 17.886,
+   "node_id": "c10074031244",
+   "osm_node_ids": [
+    575389157,
+    582799602,
+    582799603,
+    582799604,
+    10074031244
+   ]
+  },
+  {
+   "max_arm_offset_m": 17.467,
+   "node_id": "c11215795472",
+   "osm_node_ids": [
+    529659310,
+    9999459192,
+    9999459195,
+    11215795472
+   ]
+  },
+  {
+   "max_arm_offset_m": 16.816,
+   "node_id": "c7340245787",
+   "osm_node_ids": [
+    7340245787,
+    9989299994,
+    9989299999,
+    9989300490,
+    9989300494,
+    9989300496
+   ]
+  },
+  {
+   "max_arm_offset_m": 15.851,
+   "node_id": "c7066625837",
+   "osm_node_ids": [
+    7066625837,
+    7066625838,
+    9993037348,
+    9993037379,
+    9993037382,
+    9993037383
+   ]
+  },
+  {
+   "max_arm_offset_m": 15.424,
+   "node_id": "c9998502630",
+   "osm_node_ids": [
+    9998502630,
+    9998502655,
+    9998513245,
+    9998513275,
+    9998513277
+   ]
+  },
+  {
+   "max_arm_offset_m": 14.927,
+   "node_id": "c10074031440",
+   "osm_node_ids": [
+    252173320,
+    582799609,
+    10074031440
+   ]
+  },
+  {
+   "max_arm_offset_m": 14.481,
+   "node_id": "c4516794197",
+   "osm_node_ids": [
+    489577712,
+    4516794197,
+    6126938488,
+    9988094066,
+    9988141282,
+    9988141283
+   ]
+  },
+  {
+   "max_arm_offset_m": 14.313,
+   "node_id": "c252174536",
+   "osm_node_ids": [
+    252174536,
+    9999459228,
+    9999459231
+   ]
+  },
+  {
+   "max_arm_offset_m": 14.026,
+   "node_id": "c9988141259",
+   "osm_node_ids": [
+    9988141259,
+    9988141261,
+    9988141263
+   ]
+  },
+  {
+   "max_arm_offset_m": 14.02,
+   "node_id": "c9988141238",
+   "osm_node_ids": [
+    9988141238,
+    9988141249,
+    9988141251
+   ]
+  },
+  {
+   "max_arm_offset_m": 13.55,
+   "node_id": "c9998502646",
+   "osm_node_ids": [
+    9998502646,
+    9998502656,
+    9998502657,
+    9998502680
+   ]
+  },
+  {
+   "max_arm_offset_m": 12.984,
+   "node_id": "c7063909726",
+   "osm_node_ids": [
+    7063909726,
+    7063909731,
+    7066587710,
+    7066587730
+   ]
+  },
+  {
+   "max_arm_offset_m": 12.624,
+   "node_id": "c10068419513",
+   "osm_node_ids": [
+    583085771,
+    10068419513,
+    10068419514,
+    10068419515,
+    10068419516
+   ]
+  },
+  {
+   "max_arm_offset_m": 12.573,
+   "node_id": "c10072729679",
+   "osm_node_ids": [
+    10072729679,
+    10072729686,
+    10072729715
+   ]
+  },
+  {
+   "max_arm_offset_m": 12.554,
+   "node_id": "c10074019003",
+   "osm_node_ids": [
+    10074019003,
+    10074031438,
+    10074031451
+   ]
+  },
+  {
+   "max_arm_offset_m": 12.522,
+   "node_id": "c9988715687",
+   "osm_node_ids": [
+    9988715687,
+    9988715700,
+    9988742727
+   ]
+  },
+  {
+   "max_arm_offset_m": 11.75,
+   "node_id": "c583087916",
+   "osm_node_ids": [
+    583087916,
+    6524275572,
+    6524275573
+   ]
+  },
+  {
+   "max_arm_offset_m": 11.427,
+   "node_id": "c10074031441",
+   "osm_node_ids": [
+    10074031441,
+    10074031444,
+    10074031452
+   ]
+  },
+  {
+   "max_arm_offset_m": 11.033,
+   "node_id": "c10233652825",
+   "osm_node_ids": [
+    488511433,
+    10233652825,
+    10233772057
+   ]
+  },
+  {
+   "max_arm_offset_m": 10.745,
+   "node_id": "c252174274",
+   "osm_node_ids": [
+    252174274,
+    7929505159,
+    9989547042,
+    9989547044,
+    9989547047
+   ]
+  },
+  {
+   "max_arm_offset_m": 10.54,
+   "node_id": "c8641636961",
+   "osm_node_ids": [
+    8641636961,
+    8641636973,
+    8641636979
+   ]
+  },
+  {
+   "max_arm_offset_m": 10.414,
+   "node_id": "c10074031406",
+   "osm_node_ids": [
+    10074031406,
+    10074031407,
+    10074031417,
+    10074031418
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.861,
+   "node_id": "c4517283488",
+   "osm_node_ids": [
+    589543004,
+    4517283488,
+    4517284089
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.819,
+   "node_id": "c9998502700",
+   "osm_node_ids": [
+    9998502700,
+    9999458584,
+    9999458586
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.549,
+   "node_id": "c583087566",
+   "osm_node_ids": [
+    583087566,
+    9998502639,
+    9998502682
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.491,
+   "node_id": "c12616341992",
+   "osm_node_ids": [
+    583087601,
+    9992611926,
+    9999459293,
+    9999476488,
+    12616341992
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.47,
+   "node_id": "c8677860875",
+   "osm_node_ids": [
+    8677860875,
+    8677860883,
+    8677860885
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.353,
+   "node_id": "c10068325797",
+   "osm_node_ids": [
+    10068325797,
+    10074031311,
+    10074031313
+   ]
+  },
+  {
+   "max_arm_offset_m": 9.179,
+   "node_id": "c10074031355",
+   "osm_node_ids": [
+    3762171328,
+    10074031355,
+    10074031363
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.997,
+   "node_id": "c10074031345",
+   "osm_node_ids": [
+    10074031345,
+    10074050479
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.941,
+   "node_id": "c10273376177",
+   "osm_node_ids": [
+    10273376177,
+    10273376181
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.934,
+   "node_id": "c4515458399",
+   "osm_node_ids": [
+    4515458399,
+    4515458400
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.744,
+   "node_id": "c10072582641",
+   "osm_node_ids": [
+    10072582641,
+    10072582644,
+    10072582649
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.569,
+   "node_id": "c10078618884",
+   "osm_node_ids": [
+    10078618884,
+    10078618885
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.418,
+   "node_id": "c9989547323",
+   "osm_node_ids": [
+    9989547323,
+    9989547334
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.39,
+   "node_id": "c9999459242",
+   "osm_node_ids": [
+    9999459242,
+    9999459256,
+    9999459275
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.387,
+   "node_id": "c8677860862",
+   "osm_node_ids": [
+    8677860862,
+    8677860864,
+    8677860873
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.361,
+   "node_id": "c4695550270",
+   "osm_node_ids": [
+    4695550270,
+    4700232695,
+    6524275568,
+    6524275569,
+    9987266742,
+    9987266743
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.241,
+   "node_id": "c1548750729",
+   "osm_node_ids": [
+    537784586,
+    1548750729
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.222,
+   "node_id": "c9999459259",
+   "osm_node_ids": [
+    9999459259,
+    9999459260,
+    9999459274
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.15,
+   "node_id": "c10068419489",
+   "osm_node_ids": [
+    10068419489,
+    10074031431
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.096,
+   "node_id": "c2751989642",
+   "osm_node_ids": [
+    2751989642,
+    9988093986
+   ]
+  },
+  {
+   "max_arm_offset_m": 8.062,
+   "node_id": "c10081932098",
+   "osm_node_ids": [
+    10081932098,
+    10081932100,
+    10081932102,
+    10081932104
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.824,
+   "node_id": "c9999459202",
+   "osm_node_ids": [
+    9999459202,
+    9999459266
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.725,
+   "node_id": "c583240237",
+   "osm_node_ids": [
+    583240237,
+    9989106755,
+    9989300489
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.681,
+   "node_id": "c10074031253",
+   "osm_node_ids": [
+    189360833,
+    10074031253
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.672,
+   "node_id": "c8677860838",
+   "osm_node_ids": [
+    8677860838,
+    8677860840,
+    8677860842
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.656,
+   "node_id": "c10074031257",
+   "osm_node_ids": [
+    10074031257,
+    10074049061
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.637,
+   "node_id": "c10074031251",
+   "osm_node_ids": [
+    10074031251,
+    10074031252
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.418,
+   "node_id": "c7038977951",
+   "osm_node_ids": [
+    7038977951,
+    7038977966,
+    9995614540
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.385,
+   "node_id": "c2459945016",
+   "osm_node_ids": [
+    2459945016,
+    7062346685,
+    7062346686
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.384,
+   "node_id": "c10233763078",
+   "osm_node_ids": [
+    482364186,
+    10233763078
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.294,
+   "node_id": "c589544084",
+   "osm_node_ids": [
+    589544084,
+    589544096,
+    589551260,
+    589551642
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.208,
+   "node_id": "c10074031317",
+   "osm_node_ids": [
+    10074031317,
+    10074031319
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.193,
+   "node_id": "c10072729649",
+   "osm_node_ids": [
+    501819744,
+    10072729649,
+    10072733744
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.191,
+   "node_id": "c10074031315",
+   "osm_node_ids": [
+    10074031315,
+    10074031316
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.183,
+   "node_id": "c10074031287",
+   "osm_node_ids": [
+    10074031287,
+    10074031290
+   ]
+  },
+  {
+   "max_arm_offset_m": 7.04,
+   "node_id": "c589547053",
+   "osm_node_ids": [
+    589547053,
+    589547388,
+    9988399533,
+    9988399534
+   ]
+  },
+  {
+   "max_arm_offset_m": 6.631,
+   "node_id": "c9988742694",
+   "osm_node_ids": [
+    9988742694,
+    9988742702
+   ]
+  },
+  {
+   "max_arm_offset_m": 6.296,
+   "node_id": "c583240240",
+   "osm_node_ids": [
+    583240240,
+    9989300010,
+    9989300013
+   ]
+  },
+  {
+   "max_arm_offset_m": 6.082,
+   "node_id": "c279044586",
+   "osm_node_ids": [
+    279044586,
+    532394634,
+    532394662
+   ]
+  },
+  {
+   "max_arm_offset_m": 6.057,
+   "node_id": "c10068561608",
+   "osm_node_ids": [
+    10068561608,
+    10072913832,
+    10072913846
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.973,
+   "node_id": "c10074031393",
+   "osm_node_ids": [
+    10074031393,
+    10074031394
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.927,
+   "node_id": "c7066595458",
+   "osm_node_ids": [
+    7066595458,
+    7066595459
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.888,
+   "node_id": "c9993037390",
+   "osm_node_ids": [
+    9993037390,
+    9993037426
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.861,
+   "node_id": "c10074031346",
+   "osm_node_ids": [
+    10074031346,
+    10074031347
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.842,
+   "node_id": "c479979695",
+   "osm_node_ids": [
+    479979695,
+    589549963,
+    589549964,
+    589550057
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.839,
+   "node_id": "c8677860846",
+   "osm_node_ids": [
+    8677860846,
+    8677860849,
+    8677860854
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.787,
+   "node_id": "c484470522",
+   "osm_node_ids": [
+    484470522,
+    589548822
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.771,
+   "node_id": "c3145758200",
+   "osm_node_ids": [
+    3145758200,
+    9993037307
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.728,
+   "node_id": "c253946710",
+   "osm_node_ids": [
+    253946710,
+    254022921
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.69,
+   "node_id": "c482381111",
+   "osm_node_ids": [
+    482381111,
+    488615646
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.65,
+   "node_id": "c3020267520",
+   "osm_node_ids": [
+    3020267520,
+    3145821871
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.575,
+   "node_id": "c7038977956",
+   "osm_node_ids": [
+    7038977956,
+    7038977963
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.551,
+   "node_id": "c619506132",
+   "osm_node_ids": [
+    619506132,
+    619506148
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.509,
+   "node_id": "c589544883",
+   "osm_node_ids": [
+    589544883,
+    589544994
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.439,
+   "node_id": "c3057688240",
+   "osm_node_ids": [
+    3057688240,
+    3057688242
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.401,
+   "node_id": "c6126975093",
+   "osm_node_ids": [
+    6126975093,
+    9988093944,
+    9988152921,
+    9988152922,
+    9988152962,
+    9988152967
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.394,
+   "node_id": "c7038942793",
+   "osm_node_ids": [
+    7038942793,
+    7038942794
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.374,
+   "node_id": "c9989300420",
+   "osm_node_ids": [
+    9989300420,
+    9989300422
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.354,
+   "node_id": "c10282231360",
+   "osm_node_ids": [
+    270623907,
+    10282231360
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.342,
+   "node_id": "c4519733440",
+   "osm_node_ids": [
+    589526526,
+    589548180,
+    4519733440,
+    4519733456
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.326,
+   "node_id": "c4697368502",
+   "osm_node_ids": [
+    4697368502,
+    9988093904,
+    9988152965,
+    9988152966
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.279,
+   "node_id": "c2751989647",
+   "osm_node_ids": [
+    2751989647,
+    2751989649,
+    9988152993,
+    9988152994
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.262,
+   "node_id": "c9988093994",
+   "osm_node_ids": [
+    9988093994,
+    9988093996
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.262,
+   "node_id": "c9988094023",
+   "osm_node_ids": [
+    9988094023,
+    9988094024
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.261,
+   "node_id": "c9988094017",
+   "osm_node_ids": [
+    9988094017,
+    9988094018,
+    9988094031,
+    9988094033
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.254,
+   "node_id": "c9988094009",
+   "osm_node_ids": [
+    9988094009,
+    9988094010
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.23,
+   "node_id": "c9988152979",
+   "osm_node_ids": [
+    9988152979,
+    9988152989
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.21,
+   "node_id": "c9988170713",
+   "osm_node_ids": [
+    9988170713,
+    9988198024
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.205,
+   "node_id": "c2751989646",
+   "osm_node_ids": [
+    2751989646,
+    9986513550
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.192,
+   "node_id": "c6524237258",
+   "osm_node_ids": [
+    6524237258,
+    6524268459
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.169,
+   "node_id": "c9988094059",
+   "osm_node_ids": [
+    9988094059,
+    9988094060
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.151,
+   "node_id": "c9988094052",
+   "osm_node_ids": [
+    9988094052,
+    9988094053
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.043,
+   "node_id": "c9988742755",
+   "osm_node_ids": [
+    9988742755,
+    9988742756
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.916,
+   "node_id": "c9995497776",
+   "osm_node_ids": [
+    9995497776,
+    9995497793
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.868,
+   "node_id": "c7066625829",
+   "osm_node_ids": [
+    7066625829,
+    7066625830
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.864,
+   "node_id": "c10074019000",
+   "osm_node_ids": [
+    10074019000,
+    10074031469
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.856,
+   "node_id": "c10072913817",
+   "osm_node_ids": [
+    10072913817,
+    10271450890
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.855,
+   "node_id": "c4095812641",
+   "osm_node_ids": [
+    529478412,
+    4095812641
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.798,
+   "node_id": "c7005099453",
+   "osm_node_ids": [
+    7005099453,
+    7005099454
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.77,
+   "node_id": "c11151904921",
+   "osm_node_ids": [
+    529688187,
+    11151904921,
+    11151904922
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.734,
+   "node_id": "c489578158",
+   "osm_node_ids": [
+    489578158,
+    9988094081
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.698,
+   "node_id": "c4697368503",
+   "osm_node_ids": [
+    4697368503,
+    8641636941
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.583,
+   "node_id": "c4351853515",
+   "osm_node_ids": [
+    4351853515,
+    9998502661,
+    9998502674
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.56,
+   "node_id": "c1852624141",
+   "osm_node_ids": [
+    537225995,
+    1852624141
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.446,
+   "node_id": "c532363508",
+   "osm_node_ids": [
+    532363508,
+    7005414817
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.445,
+   "node_id": "c10068325799",
+   "osm_node_ids": [
+    10068325799,
+    10074031357
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.399,
+   "node_id": "c537225952",
+   "osm_node_ids": [
+    537225952,
+    537225956
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.397,
+   "node_id": "c255469408",
+   "osm_node_ids": [
+    255469408,
+    532325417
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.257,
+   "node_id": "c13503771972",
+   "osm_node_ids": [
+    13503771972,
+    13503771973
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.25,
+   "node_id": "c11339416885",
+   "osm_node_ids": [
+    9992993457,
+    11339416885
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.244,
+   "node_id": "c4095812634",
+   "osm_node_ids": [
+    529478414,
+    4095812634
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.199,
+   "node_id": "c8677860788",
+   "osm_node_ids": [
+    8677860788,
+    8677860816
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.19,
+   "node_id": "c8641636928",
+   "osm_node_ids": [
+    8641636928,
+    9986515019
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.175,
+   "node_id": "c10074031421",
+   "osm_node_ids": [
+    10074031421,
+    10074047265
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.17,
+   "node_id": "c10074031422",
+   "osm_node_ids": [
+    10074031422,
+    10074047260
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.159,
+   "node_id": "c9998513223",
+   "osm_node_ids": [
+    9998513223,
+    9998513266
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.155,
+   "node_id": "c10074031460",
+   "osm_node_ids": [
+    10074031460,
+    10074031462
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.103,
+   "node_id": "c11339396169",
+   "osm_node_ids": [
+    11339396169,
+    11339404035
+   ]
+  },
+  {
+   "max_arm_offset_m": 4.053,
+   "node_id": "c11339404036",
+   "osm_node_ids": [
+    491408131,
+    11339404036
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.95,
+   "node_id": "c10079650427",
+   "osm_node_ids": [
+    10079650427,
+    10273376113
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.872,
+   "node_id": "c582799635",
+   "osm_node_ids": [
+    582799635,
+    582799636
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.871,
+   "node_id": "c582799645",
+   "osm_node_ids": [
+    582799645,
+    582799647
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.854,
+   "node_id": "c582799514",
+   "osm_node_ids": [
+    582799514,
+    582799515
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.811,
+   "node_id": "c10074047272",
+   "osm_node_ids": [
+    10074047272,
+    10074047275
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.785,
+   "node_id": "c11339416902",
+   "osm_node_ids": [
+    11339416902,
+    11339416909
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.753,
+   "node_id": "c11339403963",
+   "osm_node_ids": [
+    11339403963,
+    11339403966
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.744,
+   "node_id": "c4095812644",
+   "osm_node_ids": [
+    529478421,
+    4095812644
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.723,
+   "node_id": "c4360774573",
+   "osm_node_ids": [
+    4360774573,
+    9998502702
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.713,
+   "node_id": "c582799581",
+   "osm_node_ids": [
+    582799581,
+    582799582
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.683,
+   "node_id": "c8679444860",
+   "osm_node_ids": [
+    8679444860,
+    9998513260
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.677,
+   "node_id": "c10074031434",
+   "osm_node_ids": [
+    10074031434,
+    10074031435
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.64,
+   "node_id": "c8677860827",
+   "osm_node_ids": [
+    8677860827,
+    8677860834
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.602,
+   "node_id": "c10072907681",
+   "osm_node_ids": [
+    10072907681,
+    10072907696
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.584,
+   "node_id": "c479990283",
+   "osm_node_ids": [
+    479990283,
+    9988449049
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.487,
+   "node_id": "c582799589",
+   "osm_node_ids": [
+    582799589,
+    582799590
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.457,
+   "node_id": "c575561511",
+   "osm_node_ids": [
+    575561511,
+    582799663
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.396,
+   "node_id": "c10081622637",
+   "osm_node_ids": [
+    10081622637,
+    10081622638
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.39,
+   "node_id": "c4095812639",
+   "osm_node_ids": [
+    489585128,
+    4095812639
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.371,
+   "node_id": "c582799665",
+   "osm_node_ids": [
+    582799665,
+    582799666
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.363,
+   "node_id": "c582799583",
+   "osm_node_ids": [
+    582799583,
+    582799584,
+    582799585,
+    583085709
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.359,
+   "node_id": "c489528403",
+   "osm_node_ids": [
+    489528403,
+    5050135995
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.353,
+   "node_id": "c582799613",
+   "osm_node_ids": [
+    582799613,
+    582799615
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.346,
+   "node_id": "c583240220",
+   "osm_node_ids": [
+    583240220,
+    9989547226
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.342,
+   "node_id": "c537225933",
+   "osm_node_ids": [
+    537225933,
+    537225935
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.342,
+   "node_id": "c582799592",
+   "osm_node_ids": [
+    582799592,
+    582799593
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.333,
+   "node_id": "c7062306784",
+   "osm_node_ids": [
+    7062306784,
+    9994996625
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.31,
+   "node_id": "c582799594",
+   "osm_node_ids": [
+    582799594,
+    582799596
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.292,
+   "node_id": "c575561512",
+   "osm_node_ids": [
+    575561512,
+    582799660
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.289,
+   "node_id": "c2942622471",
+   "osm_node_ids": [
+    532356563,
+    2942622471
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.255,
+   "node_id": "c501819741",
+   "osm_node_ids": [
+    501819741,
+    5261229573
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.251,
+   "node_id": "c9989547095",
+   "osm_node_ids": [
+    9989547095,
+    9989547294
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.25,
+   "node_id": "c6524275575",
+   "osm_node_ids": [
+    6524275575,
+    6524275576,
+    9988386078,
+    9988386079
+   ]
+  },
+  {
+   "max_arm_offset_m": 3.088,
+   "node_id": "c10001769586",
+   "osm_node_ids": [
+    9956577628,
+    10001769586
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.92,
+   "node_id": "c3777752536",
+   "osm_node_ids": [
+    3777752536,
+    9989300507
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.839,
+   "node_id": "c583087935",
+   "osm_node_ids": [
+    583087935,
+    583087937
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.593,
+   "node_id": "c2971499962",
+   "osm_node_ids": [
+    491408154,
+    2971499962
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.592,
+   "node_id": "c9988386082",
+   "osm_node_ids": [
+    9988386082,
+    9988386086
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.557,
+   "node_id": "c7023739254",
+   "osm_node_ids": [
+    7023739254,
+    9995497870
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.512,
+   "node_id": "c10068419583",
+   "osm_node_ids": [
+    10068419583,
+    10072597531
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.462,
+   "node_id": "c482794978",
+   "osm_node_ids": [
+    482794978,
+    9987266672
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.385,
+   "node_id": "c489531788",
+   "osm_node_ids": [
+    489531788,
+    8929187841
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.37,
+   "node_id": "c10014406648",
+   "osm_node_ids": [
+    466954784,
+    8677721794,
+    10014406648
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.263,
+   "node_id": "c10068613427",
+   "osm_node_ids": [
+    10068613427,
+    10072733751
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.159,
+   "node_id": "c9992655159",
+   "osm_node_ids": [
+    9992655159,
+    9992655180
+   ]
+  },
+  {
+   "max_arm_offset_m": 2.067,
+   "node_id": "c10072597542",
+   "osm_node_ids": [
+    10072597542,
+    10072729648
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.719,
+   "node_id": "c13882397041",
+   "osm_node_ids": [
+    9993037415,
+    13882397041
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.697,
+   "node_id": "c8677860802",
+   "osm_node_ids": [
+    8677860802,
+    8677860806
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.643,
+   "node_id": "c489585774",
+   "osm_node_ids": [
+    489585774,
+    9994967977
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.504,
+   "node_id": "c9994967974",
+   "osm_node_ids": [
+    9994967974,
+    9994967978
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.386,
+   "node_id": "c9998513240",
+   "osm_node_ids": [
+    9998513240,
+    9998513250
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.086,
+   "node_id": "c8677860856",
+   "osm_node_ids": [
+    8677860856,
+    8677860858
+   ]
+  },
+  {
+   "max_arm_offset_m": 1.05,
+   "node_id": "c7066587549",
+   "osm_node_ids": [
+    7066587549,
+    9999458868
+   ]
+  },
+  {
+   "max_arm_offset_m": 0.0,
+   "node_id": "c8677860800",
+   "osm_node_ids": [
+    8677860800,
+    8677860808
+   ]
+  },
+  {
+   "max_arm_offset_m": 0.0,
+   "node_id": "c8677860812",
+   "osm_node_ids": [
+    8677860812,
+    8677860898
+   ]
+  },
+  {
+   "max_arm_offset_m": 0.0,
+   "node_id": "c8677860814",
+   "osm_node_ids": [
+    8677860814,
+    8677860896
+   ]
+  }
+ ],
+ "one_way_traps": [],
+ "ramps": [
+  {
+   "connected_classes": [
+    "primary",
+    "residential",
+    "service"
+   ],
+   "edge_ids": [
+    "w1090282656.0",
+    "w1090282658.0",
+    "w1362659730.0"
+   ],
+   "osm_way_ids": [
+    1090282656,
+    1090282658,
+    1362659730
+   ],
+   "problem": "connects at fewer than two points (leads nowhere)",
+   "road_class": "primary_link"
+  }
+ ],
+ "summary": {
+  "barriers": {
+   "curb": 207,
+   "median": 6,
+   "parapet": 16,
+   "roadblock": 45
+  },
+  "bridges": {
+   "abutments": 18,
+   "bridges": 8,
+   "infill_strips": 0,
+   "kinds": {
+    "over_ground": 1,
+    "over_road": 1,
+    "over_water": 6
+   },
+   "piers": 32,
+   "piers_skipped": 0,
+   "walkways_lifted": 3,
+   "walkways_on_decks": 6
+  },
+  "buildings": {
+   "entrance_sources": {
+    "house_hint": 66,
+    "osm": 47,
+    "override": 0,
+    "storefront": 52,
+    "street": 1883
+   },
+   "facade_sources": {
+    "default": 2988,
+    "override": 0,
+    "place": 1686,
+    "tag": 2,
+    "use": 809
+   },
+   "facade_styles": {
+    "apartment_block": 720,
+    "brick_row": 105,
+    "house": 4443,
+    "industrial": 118,
+    "institutional": 41,
+    "office_glass": 0,
+    "office_precast": 56,
+    "stone_heritage": 2
+   },
+   "footprints": 5485,
+   "height_sources": {
+    "default": 5459,
+    "levels": 27
+   },
+   "house_types": {
+    "bungalow": 40,
+    "cottage": 40,
+    "detached": 158,
+    "semi": 26,
+    "terrace": 6
+   },
+   "reserved_conflicts": 53,
+   "reserved_spans": {
+    "entrance": 2048,
+    "garage_portal": 0,
+    "storefront": 159
+   },
+   "skipped": [],
+   "with_entrance": 2048,
+   "without_entrance": 3437
+  },
+  "classes": {
+   "motorway": 11,
+   "motorway_link": 10,
+   "parking": 256,
+   "primary": 85,
+   "primary_link": 15,
+   "residential": 366,
+   "secondary": 89,
+   "secondary_link": 6,
+   "service": 215,
+   "tertiary": 20
+  },
+  "components": 3,
+  "dead_ends": {
+   "bbox_edge": 48,
+   "declared_noexit": 8,
+   "likely_real": 91,
+   "parking": 52,
+   "suspicious": 0
+  },
+  "defaulted_fields": {
+   "lanes": 579,
+   "speed_kph": 525,
+   "width": 1073
+  },
+  "edges": 1073,
+  "largest_component_nodes": 766,
+  "largest_scc_nodes": 749,
+  "nodes": 795,
+  "one_way_traps": 0,
+  "oneway_dead_ends": 2,
+  "parking": {
+   "bays": 0,
+   "door_tier": 0,
+   "garage_tier": 0,
+   "garages": 0,
+   "kinds": {
+    "surface": 252
+   },
+   "lots": 252,
+   "skipped": 0,
+   "with_aisles": 22,
+   "with_capacity": 46
+  },
+  "ramp_problems": 1,
+  "retaining_walls": {
+   "metres": 20.5,
+   "stations": 52254,
+   "tallest_m": 3.47,
+   "tops_lowered": 0,
+   "wall_stations": 27,
+   "walls": 1
+  },
+  "service_addresses": {
+   "building": 0,
+   "none": 0,
+   "street": 0,
+   "tags": 0
+  },
+  "services": {},
+  "storefront_categories": {
+   "auto": 4,
+   "bakery": 2,
+   "bank": 7,
+   "books_gifts": 1,
+   "cafe": 7,
+   "clothes": 7,
+   "convenience": 5,
+   "electronics": 1,
+   "fast_food": 6,
+   "grocery": 2,
+   "hair_beauty": 12,
+   "health": 14,
+   "home": 1,
+   "liquor": 2,
+   "pharmacy": 2,
+   "restaurant": 24,
+   "services": 4,
+   "shop": 6
+  },
+  "storefront_narrow_faces": [
+   "w790041205.0/4"
+  ],
+  "storefronts": {
+   "fallback_faces": 46,
+   "filler": 15,
+   "inside": 22,
+   "mapped": 91,
+   "narrow_faces": 1,
+   "unplaced": 298,
+   "vacant": 1
+  },
+  "terrain": {
+   "cells_carved": 4023,
+   "cells_cut_under_paths": 4,
+   "cells_flattened": 79483,
+   "cells_held_before_walls": 6,
+   "cells_lowered_for_water": 238232,
+   "cells_lowered_under_decks": 8351,
+   "cells_raised_behind_walls": 5,
+   "cells_restored_under_roads": 248,
+   "cells_under_buildings": 81743,
+   "chunks": 462,
+   "junctions_flattened": 439,
+   "path_points_lifted": 100,
+   "underpasses": {
+    "tunnels": 0,
+    "uncovered": 0
+   }
+  },
+  "total_length_km": 61.18,
+  "vegetation": {
+   "areas": 137,
+   "bushes": 9606,
+   "chunks_over_400_trees": 23,
+   "max_trees_in_a_chunk": 1115,
+   "skipped": {
+    "edge on a road, sidewalk, building or water": 98,
+    "frontage on a road, sidewalk, building or water": 374,
+    "outside the district": 3,
+    "scatter on a road, sidewalk, building or water": 4729,
+    "tagged on a road, sidewalk, building or water": 5
+   },
+   "trees": 27924,
+   "trees_by_source": {
+    "row": 18,
+    "scatter": 27668,
+    "tagged": 238
+   }
+  },
+  "water": {
+   "polygons": 4,
+   "skipped": []
+  },
+  "yards": {
+   "fence_km": 3.05,
+   "fences": 221,
+   "with_back": 266,
+   "with_front": 270,
+   "with_path": 269,
+   "yards": 270
+  }
+ }
+}
