@@ -23,7 +23,7 @@
  "dependencies": [],
  "description": "Generated from OpenStreetMap by tools/osm_import. Roads, junctions, and terrain for one district.",
  "engine_api": 0,
- "id": "code430.montreal-sainte-therese",
+ "id": "code430.rive-nord-sainte-therese",
  "license": "ODbL-1.0",
  "map": {
   "bbox": [
@@ -49,8 +49,8 @@
    "northing": 5052831.0
   }
  },
- "name": "Montreal Sainte-Thérèse",
+ "name": "Rive-Nord Sainte-Thérèse",
  "schema_version": 0,
  "type": "map",
- "version": "0.1.0"
+ "version": "0.2.0"
 }
