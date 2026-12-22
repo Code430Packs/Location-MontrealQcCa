@@ -1,12 +1,12 @@
-# Greater Montreal, Quebec, Canada
+# Rive-Nord, Quebec, Canada
 
-Greater Montreal's North Shore for [Code 430](https://github.com/Code430Game/Code430Game), one
+The Rive-Nord (Montreal's North Shore) for [Code 430](https://github.com/Code430Game/Code430Game), one
 map pack per district, built from OpenStreetMap.
 
 | District | Pack | Area | Version |
 |---|---|---|---|
-| Sainte-Thérèse | `packs/sainte-therese` (`code430.montreal-sainte-therese`) | chunks x -7..6, z -14..-1 (about 3.6 × 3.6 km), inland from the river: Sainte-Thérèse, Boisbriand, part of Blainville | 0.1.0 |
-| Riverfront | `packs/riverfront` (`code430.montreal-riverfront`) | chunks x -7..6, z 0..6 (about 3.6 × 1.8 km), the strip along the Rivière des Mille Îles: the Boisbriand and Rosemère waterfront and the A-15 bridge, ending in the river | 0.1.0 |
+| Sainte-Thérèse | `packs/sainte-therese` (`code430.rive-nord-sainte-therese`) | chunks x -7..6, z -14..-1 (about 3.6 × 3.6 km), inland from the river: Sainte-Thérèse, Boisbriand, part of Blainville | 0.2.0 |
+| Riverfront | `packs/riverfront` (`code430.rive-nord-riverfront`) | chunks x -7..6, z 0..6 (about 3.6 × 1.8 km), the strip along the Rivière des Mille Îles: the Boisbriand and Rosemère waterfront and the A-15 bridge, ending in the river | 0.2.0 |
 
 The grid is turned 45° anticlockwise (`grid_rotation_deg: -45`) so the split between the two
 districts runs along the river; the game keeps north north on its maps and for the sun. The
@@ -28,6 +28,8 @@ as the template says (`python -m pack_tools version check` tells you which bump 
 then open a pull request.
 
 ## Releases
+0.1.0 used the ids `code430.montreal-*`; 0.2.0 renamed them to `code430.rive-nord-*` (the repository was `Location-MontrealQcCa`).
+
 Tag `<district>-v<version>` (for example `riverfront-v0.1.0`); CI validates the pack and
 publishes a zip and its sha256. The game pins a release in its `packs.lock.json`.
 

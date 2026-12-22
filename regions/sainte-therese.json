@@ -1,5 +1,5 @@
 {
-  "name": "montreal-sainte-therese",
+  "name": "rive-nord-sainte-therese",
   "origin": {
     "lat": 45.6229223,
     "lon": -73.8194275
@@ -13,7 +13,7 @@
       0
     ]
   },
-  "pack_id": "code430.montreal-sainte-therese",
-  "pack_name": "Montreal Sainte-Thérèse",
+  "pack_id": "code430.rive-nord-sainte-therese",
+  "pack_name": "Rive-Nord Sainte-Thérèse",
   "dem": "hrdem"
 }
