@@ -1,0 +1,19 @@
+{
+  "name": "montreal-riverfront",
+  "origin": {
+    "lat": 45.6229223,
+    "lon": -73.8194275
+  },
+  "grid_rotation_deg": -45,
+  "border": {
+    "chunks": [
+      -7,
+      0,
+      7,
+      7
+    ]
+  },
+  "pack_id": "code430.montreal-riverfront",
+  "pack_name": "Montreal Riverfront",
+  "dem": "hrdem"
+}

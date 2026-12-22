@@ -1,0 +1,56 @@
+{
+ "attribution": [
+  "© OpenStreetMap contributors",
+  "Elevation: High Resolution Digital Elevation Model (HRDEM), Natural Resources Canada, Open Government Licence - Canada"
+ ],
+ "authors": [
+  "Code 430 contributors"
+ ],
+ "build": {
+  "importer": "46cef816a835",
+  "inputs": {
+   "bridges": "2026-12-22T19:32:21Z",
+   "buildings": "2026-12-22T19:31:20Z",
+   "entrances": "2026-12-22T19:55:38Z",
+   "parking": "2026-12-22T19:33:22Z",
+   "roads": "2026-07-28T02:16:18Z",
+   "services": "2026-12-22T19:55:38Z",
+   "storefronts": "2026-12-22T19:55:38Z",
+   "vegetation": "2026-12-22T19:55:38Z",
+   "water": "2026-12-22T19:20:14Z"
+  }
+ },
+ "dependencies": [],
+ "description": "Generated from OpenStreetMap by tools/osm_import. Roads, junctions, and terrain for one district.",
+ "engine_api": 0,
+ "id": "code430.montreal-riverfront",
+ "license": "ODbL-1.0",
+ "map": {
+  "bbox": [
+   45.6001189,
+   -73.8359184,
+   45.6341587,
+   -73.7869299
+  ],
+  "border": {
+   "chunks": [
+    -7,
+    0,
+    7,
+    7
+   ]
+  },
+  "crs": "EPSG:32618",
+  "grid_rotation_deg": -45.0,
+  "origin": {
+   "easting": 592033.0,
+   "lat": 45.6229249,
+   "lon": -73.8194314,
+   "northing": 5052831.0
+  }
+ },
+ "name": "Montreal Riverfront",
+ "schema_version": 0,
+ "type": "map",
+ "version": "0.1.0"
+}

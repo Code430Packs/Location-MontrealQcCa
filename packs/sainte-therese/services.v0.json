@@ -1,0 +1,65 @@
+{
+ "places": [
+  {
+   "address": "on Avenue Alexandre-le-Grand",
+   "at": [
+    -1689.2,
+    38.04,
+    -1216.79
+   ],
+   "id": "n1211801116",
+   "kind": "police",
+   "name": "Régie intermunicipale de police Thérèse-De Blainville",
+   "road_node": "n8679878478"
+  },
+  {
+   "address": "on Boulevard Ducharme",
+   "at": [
+    192.4,
+    49.2,
+    -3148.4
+   ],
+   "id": "n2513091212",
+   "kind": "police",
+   "name": "Régie Intermunicipale De Police Thérèse-De-Blainville",
+   "road_node": "n2806098355"
+  },
+  {
+   "address": "3305 Boulevard de la Grande-Allée",
+   "at": [
+    -1757.42,
+    42.82,
+    -2260.32
+   ],
+   "id": "n2753858214",
+   "kind": "fire_station",
+   "name": "Caserne 4 (Boisbriand)",
+   "road_node": "n9965628201"
+  },
+  {
+   "at": [
+    3086.98,
+    33.56,
+    -1485.22
+   ],
+   "id": "n3012244572",
+   "kind": "fire_station",
+   "name": "Caserne 7 (Blainville Sud)",
+   "road_node": "b64"
+  },
+  {
+   "address": "200 Boulevard Ducharme",
+   "at": [
+    496.78,
+    48.6,
+    -3135.43
+   ],
+   "id": "n9970720599",
+   "kind": "fire_station",
+   "name": "CASERNE DE POMPIERS;Service de sécurité Incendie ville de Sainte-Thérèse",
+   "road_node": "n9970786419"
+  }
+ ],
+ "schema_version": 0,
+ "units": "metres, x east, z south; y the ground"
+}

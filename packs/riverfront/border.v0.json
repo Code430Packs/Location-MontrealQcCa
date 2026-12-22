@@ -1,0 +1,1008 @@
+{
+ "chunks": [
+  -7,
+  0,
+  7,
+  7
+ ],
+ "crossings": [
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40386124.2",
+   "heading": [
+    0.9819,
+    -0.1894
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b19",
+   "osm_way_id": 40386124,
+   "position": [
+    1792.0,
+    26.591,
+    166.421
+   ],
+   "side": "east",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40414832.0",
+   "heading": [
+    0.9967,
+    -0.0814
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b20",
+   "osm_way_id": 40414832,
+   "position": [
+    1792.0,
+    25.417,
+    371.488
+   ],
+   "side": "east",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "secondary",
+   "edge": "w674530023.0",
+   "heading": [
+    0.9895,
+    -0.1444
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b43",
+   "osm_way_id": 674530023,
+   "position": [
+    1792.0,
+    26.958,
+    676.213
+   ],
+   "side": "east",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w428806473.2",
+   "heading": [
+    -0.0107,
+    -0.9999
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b35",
+   "osm_way_id": 428806473,
+   "position": [
+    -1744.584,
+    28.662,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42461329.0",
+   "heading": [
+    0.0236,
+    -0.9997
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b32",
+   "osm_way_id": 42461329,
+   "position": [
+    -1665.833,
+    28.663,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1090851467.1",
+   "heading": [
+    -0.0329,
+    -0.9995
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b8",
+   "osm_way_id": 1090851467,
+   "position": [
+    -1589.604,
+    28.607,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42459038.2",
+   "heading": [
+    -0.0279,
+    -0.9996
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b30",
+   "osm_way_id": 42459038,
+   "position": [
+    -1503.71,
+    27.989,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1090847978.5",
+   "heading": [
+    -0.0302,
+    -0.9995
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b7",
+   "osm_way_id": 1090847978,
+   "position": [
+    -1130.847,
+    27.639,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42455546.1",
+   "heading": [
+    -0.0337,
+    -0.9994
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b29",
+   "osm_way_id": 42455546,
+   "position": [
+    -1045.401,
+    27.916,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42455536.0",
+   "heading": [
+    -0.0373,
+    -0.9993
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b28",
+   "osm_way_id": 42455536,
+   "position": [
+    -971.974,
+    26.464,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "motorway_link",
+   "edge": "w1087239575.0",
+   "heading": [
+    -0.0465,
+    -0.9989
+   ],
+   "lanes_in": 1,
+   "lanes_out": 0,
+   "layer": 0,
+   "node": "b2",
+   "osm_way_id": 1087239575,
+   "position": [
+    -752.684,
+    27.934,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 5.6
+  },
+  {
+   "bridge": false,
+   "class": "motorway",
+   "edge": "w1087239577.0",
+   "heading": [
+    -0.165,
+    -0.9863
+   ],
+   "lanes_in": 3,
+   "lanes_out": 0,
+   "layer": 0,
+   "node": "b3",
+   "osm_way_id": 1087239577,
+   "position": [
+    -729.994,
+    28.273,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 14.0
+  },
+  {
+   "bridge": false,
+   "class": "motorway",
+   "edge": "w23482659.0",
+   "heading": [
+    -0.1698,
+    -0.9855
+   ],
+   "lanes_in": 0,
+   "lanes_out": 3,
+   "layer": 0,
+   "node": "b13",
+   "osm_way_id": 23482659,
+   "position": [
+    -696.391,
+    28.203,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 14.0
+  },
+  {
+   "bridge": false,
+   "class": "motorway_link",
+   "edge": "w438345284.0",
+   "heading": [
+    -0.1257,
+    -0.9921
+   ],
+   "lanes_in": 0,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b36",
+   "osm_way_id": 438345284,
+   "position": [
+    -670.793,
+    27.843,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 5.6
+  },
+  {
+   "bridge": false,
+   "class": "tertiary",
+   "edge": "w936733004.0",
+   "heading": [
+    -0.0275,
+    -0.9996
+   ],
+   "lanes_in": 1,
+   "lanes_out": 2,
+   "layer": 0,
+   "node": "b45",
+   "osm_way_id": 936733004,
+   "position": [
+    -604.797,
+    27.695,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 10.5
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w23526430.2",
+   "heading": [
+    -0.0518,
+    -0.9987
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b14",
+   "osm_way_id": 23526430,
+   "position": [
+    -537.05,
+    27.147,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42411216.0",
+   "heading": [
+    -0.0529,
+    -0.9986
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b26",
+   "osm_way_id": 42411216,
+   "position": [
+    -455.607,
+    25.669,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42411212.1",
+   "heading": [
+    -0.0486,
+    -0.9988
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b25",
+   "osm_way_id": 42411212,
+   "position": [
+    -378.183,
+    25.63,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1092077667.1",
+   "heading": [
+    -0.0592,
+    -0.9982
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b9",
+   "osm_way_id": 1092077667,
+   "position": [
+    -300.617,
+    24.99,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w26579473.0",
+   "heading": [
+    -0.0449,
+    -0.999
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b17",
+   "osm_way_id": 26579473,
+   "position": [
+    -50.199,
+    26.082,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42411815.0",
+   "heading": [
+    -0.0487,
+    -0.9988
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b27",
+   "osm_way_id": 42411815,
+   "position": [
+    25.565,
+    26.204,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "tertiary",
+   "edge": "w676602468.2",
+   "heading": [
+    -0.0385,
+    -0.9993
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b44",
+   "osm_way_id": 676602468,
+   "position": [
+    101.552,
+    28.015,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w46270910.4",
+   "heading": [
+    0.0982,
+    -0.9952
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b41",
+   "osm_way_id": 46270910,
+   "position": [
+    241.772,
+    26.624,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w25124223.0b2",
+   "heading": [
+    -0.0261,
+    -0.9997
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b16",
+   "osm_way_id": 25124223,
+   "position": [
+    324.156,
+    26.211,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w25124223.0b1",
+   "heading": [
+    -0.4404,
+    -0.8978
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b15",
+   "osm_way_id": 25124223,
+   "position": [
+    417.097,
+    25.912,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40513201.2",
+   "heading": [
+    0.8743,
+    -0.4854
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b22",
+   "osm_way_id": 40513201,
+   "position": [
+    422.212,
+    25.856,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40514437.0",
+   "heading": [
+    -0.0134,
+    -0.9999
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b23",
+   "osm_way_id": 40514437,
+   "position": [
+    506.205,
+    26.462,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w45800807.0",
+   "heading": [
+    -0.0462,
+    -0.9989
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b39",
+   "osm_way_id": 45800807,
+   "position": [
+    597.525,
+    27.525,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40513201.0",
+   "heading": [
+    -0.0424,
+    -0.9991
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b21",
+   "osm_way_id": 40513201,
+   "position": [
+    685.625,
+    27.71,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "service",
+   "edge": "w1090508870.20",
+   "heading": [
+    -0.0369,
+    -0.9993
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b5",
+   "osm_way_id": 1090508870,
+   "position": [
+    916.45,
+    28.403,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "primary",
+   "edge": "w1090363360.0",
+   "heading": [
+    -0.0343,
+    -0.9994
+   ],
+   "lanes_in": 2,
+   "lanes_out": 0,
+   "layer": 0,
+   "node": "b4",
+   "osm_way_id": 1090363360,
+   "position": [
+    982.156,
+    28.256,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "primary",
+   "edge": "w233925634.0",
+   "heading": [
+    -0.0335,
+    -0.9994
+   ],
+   "lanes_in": 0,
+   "lanes_out": 2,
+   "layer": 0,
+   "node": "b12",
+   "osm_way_id": 233925634,
+   "position": [
+    992.894,
+    28.24,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1289389246.0",
+   "heading": [
+    -0.0751,
+    -0.9972
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b11",
+   "osm_way_id": 1289389246,
+   "position": [
+    1528.858,
+    29.574,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1289389245.0",
+   "heading": [
+    -0.0562,
+    -0.9984
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b10",
+   "osm_way_id": 1289389245,
+   "position": [
+    1603.908,
+    30.04,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w40384372.0",
+   "heading": [
+    0.8642,
+    -0.5032
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b18",
+   "osm_way_id": 40384372,
+   "position": [
+    1699.633,
+    30.663,
+    0.0
+   ],
+   "side": "north",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "motorway",
+   "edge": "w455247757.0",
+   "heading": [
+    0.0321,
+    0.9995
+   ],
+   "lanes_in": 0,
+   "lanes_out": 3,
+   "layer": 0,
+   "node": "b38",
+   "osm_way_id": 455247757,
+   "position": [
+    -609.163,
+    26.432,
+    1792.0
+   ],
+   "side": "south",
+   "tunnel": false,
+   "width_m": 14.0
+  },
+  {
+   "bridge": false,
+   "class": "motorway",
+   "edge": "w455247754.0",
+   "heading": [
+    0.0288,
+    0.9996
+   ],
+   "lanes_in": 3,
+   "lanes_out": 0,
+   "layer": 0,
+   "node": "b37",
+   "osm_way_id": 455247754,
+   "position": [
+    -595.603,
+    26.426,
+    1792.0
+   ],
+   "side": "south",
+   "tunnel": false,
+   "width_m": 14.0
+  },
+  {
+   "bridge": true,
+   "class": "primary",
+   "edge": "w40610491.0",
+   "heading": [
+    -0.4142,
+    0.9102
+   ],
+   "lanes_in": 2,
+   "lanes_out": 2,
+   "layer": 1,
+   "node": "b24",
+   "osm_way_id": 40610491,
+   "position": [
+    916.85,
+    24.172,
+    1792.0
+   ],
+   "side": "south",
+   "tunnel": false,
+   "width_m": 14.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42461327.1",
+   "heading": [
+    -0.9997,
+    0.0241
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b31",
+   "osm_way_id": 42461327,
+   "position": [
+    -1792.0,
+    28.419,
+    26.535
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42461836.2",
+   "heading": [
+    -0.9996,
+    0.0266
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b34",
+   "osm_way_id": 42461836,
+   "position": [
+    -1792.0,
+    28.437,
+    106.595
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w42461828.1",
+   "heading": [
+    -0.9501,
+    0.3121
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b33",
+   "osm_way_id": 42461828,
+   "position": [
+    -1792.0,
+    27.71,
+    247.669
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w1085456215.0",
+   "heading": [
+    -0.9401,
+    0.3408
+   ],
+   "lanes_in": 0,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b1",
+   "osm_way_id": 1085456215,
+   "position": [
+    -1792.0,
+    27.019,
+    323.613
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 3.5
+  },
+  {
+   "bridge": false,
+   "class": "secondary",
+   "edge": "w1090628956.2",
+   "heading": [
+    -0.9526,
+    0.3043
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b6",
+   "osm_way_id": 1090628956,
+   "position": [
+    -1792.0,
+    26.212,
+    403.789
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w46226458.0",
+   "heading": [
+    -0.6017,
+    0.7987
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b40",
+   "osm_way_id": 46226458,
+   "position": [
+    -1792.0,
+    24.214,
+    948.324
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "bridge": false,
+   "class": "residential",
+   "edge": "w595203621.1",
+   "heading": [
+    -0.4899,
+    0.8718
+   ],
+   "lanes_in": 1,
+   "lanes_out": 1,
+   "layer": 0,
+   "node": "b42",
+   "osm_way_id": 595203621,
+   "position": [
+    -1792.0,
+    23.946,
+    1383.976
+   ],
+   "side": "west",
+   "tunnel": false,
+   "width_m": 7.0
+  }
+ ],
+ "rect": [
+  -1792.0,
+  0.0,
+  1792.0,
+  1792.0
+ ],
+ "schema_version": 0,
+ "units": "metres, local x east and z south"
+}
